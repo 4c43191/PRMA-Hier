@@ -1,0 +1,444 @@
+{
+  "encoders": {
+    "bge_base_en_v1_5": {
+      "model_id": "BAAI/bge-base-en-v1.5",
+      "prefix": "",
+      "datasets": {
+        "crisislext26_en_open": {
+          "full_raw": {
+            "n_docs": 3120,
+            "n_parents": 12,
+            "n_subtopics": 70,
+            "parent_var_pct": 23.97,
+            "subtopic_var_pct": 6.75,
+            "noise_var_pct": 69.28,
+            "parent_to_subtopic_ratio": 3.55
+          },
+          "offline_raw": {
+            "n_docs": 2184,
+            "n_parents": 9,
+            "n_subtopics": 53,
+            "parent_var_pct": 20.51,
+            "subtopic_var_pct": 7.13,
+            "noise_var_pct": 72.35,
+            "parent_to_subtopic_ratio": 2.88
+          },
+          "full_centered": {
+            "n_docs": 3120,
+            "n_parents": 12,
+            "n_subtopics": 70,
+            "parent_var_pct": 23.67,
+            "subtopic_var_pct": 6.88,
+            "noise_var_pct": 69.45,
+            "parent_to_subtopic_ratio": 3.44
+          },
+          "offline_centered": {
+            "n_docs": 2184,
+            "n_parents": 9,
+            "n_subtopics": 53,
+            "parent_var_pct": 20.6,
+            "subtopic_var_pct": 7.25,
+            "noise_var_pct": 72.15,
+            "parent_to_subtopic_ratio": 2.84
+          }
+        },
+        "crisisnlp_en_open": {
+          "full_raw": {
+            "n_docs": 2700,
+            "n_parents": 9,
+            "n_subtopics": 71,
+            "parent_var_pct": 18.75,
+            "subtopic_var_pct": 9.94,
+            "noise_var_pct": 71.31,
+            "parent_to_subtopic_ratio": 1.89
+          },
+          "offline_raw": {
+            "n_docs": 1890,
+            "n_parents": 7,
+            "n_subtopics": 55,
+            "parent_var_pct": 19.68,
+            "subtopic_var_pct": 9.65,
+            "noise_var_pct": 70.67,
+            "parent_to_subtopic_ratio": 2.04
+          },
+          "full_centered": {
+            "n_docs": 2700,
+            "n_parents": 9,
+            "n_subtopics": 71,
+            "parent_var_pct": 19.31,
+            "subtopic_var_pct": 9.96,
+            "noise_var_pct": 70.73,
+            "parent_to_subtopic_ratio": 1.94
+          },
+          "offline_centered": {
+            "n_docs": 1890,
+            "n_parents": 7,
+            "n_subtopics": 55,
+            "parent_var_pct": 20.15,
+            "subtopic_var_pct": 9.7,
+            "noise_var_pct": 70.15,
+            "parent_to_subtopic_ratio": 2.08
+          }
+        },
+        "humaid_en_open": {
+          "full_raw": {
+            "n_docs": 3120,
+            "n_parents": 12,
+            "n_subtopics": 107,
+            "parent_var_pct": 18.02,
+            "subtopic_var_pct": 9.07,
+            "noise_var_pct": 72.91,
+            "parent_to_subtopic_ratio": 1.99
+          },
+          "offline_raw": {
+            "n_docs": 2184,
+            "n_parents": 9,
+            "n_subtopics": 79,
+            "parent_var_pct": 17.37,
+            "subtopic_var_pct": 9.06,
+            "noise_var_pct": 73.57,
+            "parent_to_subtopic_ratio": 1.92
+          },
+          "full_centered": {
+            "n_docs": 3120,
+            "n_parents": 12,
+            "n_subtopics": 107,
+            "parent_var_pct": 18.33,
+            "subtopic_var_pct": 9.12,
+            "noise_var_pct": 72.54,
+            "parent_to_subtopic_ratio": 2.01
+          },
+          "offline_centered": {
+            "n_docs": 2184,
+            "n_parents": 9,
+            "n_subtopics": 79,
+            "parent_var_pct": 17.65,
+            "subtopic_var_pct": 9.15,
+            "noise_var_pct": 73.2,
+            "parent_to_subtopic_ratio": 1.93
+          }
+        }
+      }
+    },
+    "e5_base_v2": {
+      "model_id": "intfloat/e5-base-v2",
+      "prefix": "passage: ",
+      "datasets": {
+        "crisislext26_en_open": {
+          "full_raw": {
+            "n_docs": 3120,
+            "n_parents": 12,
+            "n_subtopics": 70,
+            "parent_var_pct": 21.75,
+            "subtopic_var_pct": 6.73,
+            "noise_var_pct": 71.53,
+            "parent_to_subtopic_ratio": 3.23
+          },
+          "offline_raw": {
+            "n_docs": 2184,
+            "n_parents": 9,
+            "n_subtopics": 53,
+            "parent_var_pct": 18.42,
+            "subtopic_var_pct": 7.19,
+            "noise_var_pct": 74.39,
+            "parent_to_subtopic_ratio": 2.56
+          },
+          "full_centered": {
+            "n_docs": 3120,
+            "n_parents": 12,
+            "n_subtopics": 70,
+            "parent_var_pct": 21.63,
+            "subtopic_var_pct": 6.81,
+            "noise_var_pct": 71.56,
+            "parent_to_subtopic_ratio": 3.17
+          },
+          "offline_centered": {
+            "n_docs": 2184,
+            "n_parents": 9,
+            "n_subtopics": 53,
+            "parent_var_pct": 18.56,
+            "subtopic_var_pct": 7.26,
+            "noise_var_pct": 74.18,
+            "parent_to_subtopic_ratio": 2.56
+          }
+        },
+        "crisisnlp_en_open": {
+          "full_raw": {
+            "n_docs": 2700,
+            "n_parents": 9,
+            "n_subtopics": 71,
+            "parent_var_pct": 17.8,
+            "subtopic_var_pct": 10.11,
+            "noise_var_pct": 72.09,
+            "parent_to_subtopic_ratio": 1.76
+          },
+          "offline_raw": {
+            "n_docs": 1890,
+            "n_parents": 7,
+            "n_subtopics": 55,
+            "parent_var_pct": 18.64,
+            "subtopic_var_pct": 9.99,
+            "noise_var_pct": 71.37,
+            "parent_to_subtopic_ratio": 1.87
+          },
+          "full_centered": {
+            "n_docs": 2700,
+            "n_parents": 9,
+            "n_subtopics": 71,
+            "parent_var_pct": 18.41,
+            "subtopic_var_pct": 10.18,
+            "noise_var_pct": 71.4,
+            "parent_to_subtopic_ratio": 1.81
+          },
+          "offline_centered": {
+            "n_docs": 1890,
+            "n_parents": 7,
+            "n_subtopics": 55,
+            "parent_var_pct": 19.19,
+            "subtopic_var_pct": 10.08,
+            "noise_var_pct": 70.73,
+            "parent_to_subtopic_ratio": 1.9
+          }
+        },
+        "humaid_en_open": {
+          "full_raw": {
+            "n_docs": 3120,
+            "n_parents": 12,
+            "n_subtopics": 107,
+            "parent_var_pct": 17.88,
+            "subtopic_var_pct": 8.62,
+            "noise_var_pct": 73.5,
+            "parent_to_subtopic_ratio": 2.07
+          },
+          "offline_raw": {
+            "n_docs": 2184,
+            "n_parents": 9,
+            "n_subtopics": 79,
+            "parent_var_pct": 16.69,
+            "subtopic_var_pct": 8.66,
+            "noise_var_pct": 74.65,
+            "parent_to_subtopic_ratio": 1.93
+          },
+          "full_centered": {
+            "n_docs": 3120,
+            "n_parents": 12,
+            "n_subtopics": 107,
+            "parent_var_pct": 18.09,
+            "subtopic_var_pct": 8.67,
+            "noise_var_pct": 73.24,
+            "parent_to_subtopic_ratio": 2.09
+          },
+          "offline_centered": {
+            "n_docs": 2184,
+            "n_parents": 9,
+            "n_subtopics": 79,
+            "parent_var_pct": 16.93,
+            "subtopic_var_pct": 8.75,
+            "noise_var_pct": 74.32,
+            "parent_to_subtopic_ratio": 1.94
+          }
+        }
+      }
+    },
+    "all_mpnet_base_v2": {
+      "model_id": "sentence-transformers/all-mpnet-base-v2",
+      "prefix": "",
+      "datasets": {
+        "crisislext26_en_open": {
+          "full_raw": {
+            "n_docs": 3120,
+            "n_parents": 12,
+            "n_subtopics": 70,
+            "parent_var_pct": 25.35,
+            "subtopic_var_pct": 7.8,
+            "noise_var_pct": 66.85,
+            "parent_to_subtopic_ratio": 3.25
+          },
+          "offline_raw": {
+            "n_docs": 2184,
+            "n_parents": 9,
+            "n_subtopics": 53,
+            "parent_var_pct": 21.04,
+            "subtopic_var_pct": 8.26,
+            "noise_var_pct": 70.7,
+            "parent_to_subtopic_ratio": 2.55
+          },
+          "full_centered": {
+            "n_docs": 3120,
+            "n_parents": 12,
+            "n_subtopics": 70,
+            "parent_var_pct": 25.15,
+            "subtopic_var_pct": 7.96,
+            "noise_var_pct": 66.89,
+            "parent_to_subtopic_ratio": 3.16
+          },
+          "offline_centered": {
+            "n_docs": 2184,
+            "n_parents": 9,
+            "n_subtopics": 53,
+            "parent_var_pct": 21.21,
+            "subtopic_var_pct": 8.42,
+            "noise_var_pct": 70.36,
+            "parent_to_subtopic_ratio": 2.52
+          }
+        },
+        "crisisnlp_en_open": {
+          "full_raw": {
+            "n_docs": 2700,
+            "n_parents": 9,
+            "n_subtopics": 71,
+            "parent_var_pct": 20.62,
+            "subtopic_var_pct": 11.32,
+            "noise_var_pct": 68.06,
+            "parent_to_subtopic_ratio": 1.82
+          },
+          "offline_raw": {
+            "n_docs": 1890,
+            "n_parents": 7,
+            "n_subtopics": 55,
+            "parent_var_pct": 21.17,
+            "subtopic_var_pct": 11.2,
+            "noise_var_pct": 67.63,
+            "parent_to_subtopic_ratio": 1.89
+          },
+          "full_centered": {
+            "n_docs": 2700,
+            "n_parents": 9,
+            "n_subtopics": 71,
+            "parent_var_pct": 21.77,
+            "subtopic_var_pct": 11.46,
+            "noise_var_pct": 66.76,
+            "parent_to_subtopic_ratio": 1.9
+          },
+          "offline_centered": {
+            "n_docs": 1890,
+            "n_parents": 7,
+            "n_subtopics": 55,
+            "parent_var_pct": 22.28,
+            "subtopic_var_pct": 11.37,
+            "noise_var_pct": 66.35,
+            "parent_to_subtopic_ratio": 1.96
+          }
+        },
+        "humaid_en_open": {
+          "full_raw": {
+            "n_docs": 3120,
+            "n_parents": 12,
+            "n_subtopics": 107,
+            "parent_var_pct": 19.55,
+            "subtopic_var_pct": 10.31,
+            "noise_var_pct": 70.14,
+            "parent_to_subtopic_ratio": 1.9
+          },
+          "offline_raw": {
+            "n_docs": 2184,
+            "n_parents": 9,
+            "n_subtopics": 79,
+            "parent_var_pct": 17.54,
+            "subtopic_var_pct": 10.48,
+            "noise_var_pct": 71.98,
+            "parent_to_subtopic_ratio": 1.67
+          },
+          "full_centered": {
+            "n_docs": 3120,
+            "n_parents": 12,
+            "n_subtopics": 107,
+            "parent_var_pct": 19.92,
+            "subtopic_var_pct": 10.44,
+            "noise_var_pct": 69.64,
+            "parent_to_subtopic_ratio": 1.91
+          },
+          "offline_centered": {
+            "n_docs": 2184,
+            "n_parents": 9,
+            "n_subtopics": 79,
+            "parent_var_pct": 17.86,
+            "subtopic_var_pct": 10.66,
+            "noise_var_pct": 71.48,
+            "parent_to_subtopic_ratio": 1.68
+          }
+        }
+      }
+    }
+  },
+  "macro_avg": {
+    "bge_base_en_v1_5": {
+      "full_raw": {
+        "parent_var_pct": 20.25,
+        "subtopic_var_pct": 8.59,
+        "noise_var_pct": 71.17,
+        "parent_to_subtopic_ratio": 2.48
+      },
+      "offline_raw": {
+        "parent_var_pct": 19.19,
+        "subtopic_var_pct": 8.61,
+        "noise_var_pct": 72.2,
+        "parent_to_subtopic_ratio": 2.28
+      },
+      "full_centered": {
+        "parent_var_pct": 20.44,
+        "subtopic_var_pct": 8.65,
+        "noise_var_pct": 70.91,
+        "parent_to_subtopic_ratio": 2.46
+      },
+      "offline_centered": {
+        "parent_var_pct": 19.47,
+        "subtopic_var_pct": 8.7,
+        "noise_var_pct": 71.83,
+        "parent_to_subtopic_ratio": 2.28
+      }
+    },
+    "e5_base_v2": {
+      "full_raw": {
+        "parent_var_pct": 19.14,
+        "subtopic_var_pct": 8.49,
+        "noise_var_pct": 72.37,
+        "parent_to_subtopic_ratio": 2.35
+      },
+      "offline_raw": {
+        "parent_var_pct": 17.92,
+        "subtopic_var_pct": 8.61,
+        "noise_var_pct": 73.47,
+        "parent_to_subtopic_ratio": 2.12
+      },
+      "full_centered": {
+        "parent_var_pct": 19.38,
+        "subtopic_var_pct": 8.55,
+        "noise_var_pct": 72.07,
+        "parent_to_subtopic_ratio": 2.36
+      },
+      "offline_centered": {
+        "parent_var_pct": 18.23,
+        "subtopic_var_pct": 8.7,
+        "noise_var_pct": 73.08,
+        "parent_to_subtopic_ratio": 2.13
+      }
+    },
+    "all_mpnet_base_v2": {
+      "full_raw": {
+        "parent_var_pct": 21.84,
+        "subtopic_var_pct": 9.81,
+        "noise_var_pct": 68.35,
+        "parent_to_subtopic_ratio": 2.32
+      },
+      "offline_raw": {
+        "parent_var_pct": 19.92,
+        "subtopic_var_pct": 9.98,
+        "noise_var_pct": 70.1,
+        "parent_to_subtopic_ratio": 2.04
+      },
+      "full_centered": {
+        "parent_var_pct": 22.28,
+        "subtopic_var_pct": 9.95,
+        "noise_var_pct": 67.76,
+        "parent_to_subtopic_ratio": 2.32
+      },
+      "offline_centered": {
+        "parent_var_pct": 20.45,
+        "subtopic_var_pct": 10.15,
+        "noise_var_pct": 69.4,
+        "parent_to_subtopic_ratio": 2.05
+      }
+    }
+  }
+}

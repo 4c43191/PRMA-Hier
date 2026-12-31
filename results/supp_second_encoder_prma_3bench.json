@@ -1,0 +1,3076 @@
+{
+  "encoders": {
+    "e5_base_v2": {
+      "model_id": "intfloat/e5-base-v2",
+      "prefix": "passage: ",
+      "datasets": {
+        "crisislext26_en_open": {
+          "Raw_Encoder": {
+            "E2E_NMI": 0.7308017017143621,
+            "E2E_ARI": 0.4218640570099514,
+            "E2E_Pur": 0.5737179487179487,
+            "E2E_Hyb": 0.2724358974358974,
+            "ORA_NMI": 0.7511023243600887,
+            "ORA_ARI": 0.4378220064280525,
+            "ORA_Pur": 0.6064102564102564,
+            "ORA_Hyb": 0.3974358974358974
+          },
+          "ZCA_Whitening": {
+            "E2E_NMI": 0.7312888182178885,
+            "E2E_ARI": 0.41656634262231595,
+            "E2E_Pur": 0.5791666666666667,
+            "E2E_Hyb": 0.3247863247863248,
+            "ORA_NMI": 0.7499515382575107,
+            "ORA_ARI": 0.41539197236241204,
+            "ORA_Pur": 0.5881410256410257,
+            "ORA_Hyb": 0.3333333333333333
+          },
+          "LEACE": {
+            "E2E_NMI": 0.7320965040059527,
+            "E2E_ARI": 0.4155152475721463,
+            "E2E_Pur": 0.5878205128205128,
+            "E2E_Hyb": 0.2724358974358974,
+            "ORA_NMI": 0.7485041363524044,
+            "ORA_ARI": 0.42429336089104525,
+            "ORA_Pur": 0.6067307692307692,
+            "ORA_Hyb": 0.3482905982905983
+          },
+          "LDA_Global": {
+            "E2E_NMI": 0.7263127152183875,
+            "E2E_ARI": 0.41607168133328776,
+            "E2E_Pur": 0.5833333333333334,
+            "E2E_Hyb": 0.23824786324786323,
+            "ORA_NMI": 0.7467778213543435,
+            "ORA_ARI": 0.4402398737163701,
+            "ORA_Pur": 0.6314102564102564,
+            "ORA_Hyb": 0.4188034188034188
+          },
+          "LDA_WithinParent": {
+            "E2E_NMI": 0.7272712632077478,
+            "E2E_ARI": 0.4192546219318056,
+            "E2E_Pur": 0.575,
+            "E2E_Hyb": 0.25,
+            "ORA_NMI": 0.7496859706208281,
+            "ORA_ARI": 0.43602667119579985,
+            "ORA_Pur": 0.6211538461538462,
+            "ORA_Hyb": 0.40384615384615385
+          },
+          "Ridge_Global": {
+            "E2E_NMI": 0.7308004321294146,
+            "E2E_ARI": 0.4387124026808566,
+            "E2E_Pur": 0.5951923076923077,
+            "E2E_Hyb": 0.30662393162393164,
+            "ORA_NMI": 0.7548981396058623,
+            "ORA_ARI": 0.44621606800265606,
+            "ORA_Pur": 0.6205128205128205,
+            "ORA_Hyb": 0.469017094017094
+          },
+          "IA_Global": {
+            "E2E_NMI": 0.7299625515627902,
+            "E2E_ARI": 0.4286896002699652,
+            "E2E_Pur": 0.5810897435897436,
+            "E2E_Hyb": 0.26175213675213677,
+            "ORA_NMI": 0.753083905025706,
+            "ORA_ARI": 0.44919262001947724,
+            "ORA_Pur": 0.6211538461538462,
+            "ORA_Hyb": 0.46047008547008544
+          },
+          "Ridge_WithinParent": {
+            "E2E_NMI": 0.731719367714208,
+            "E2E_ARI": 0.435238831091474,
+            "E2E_Pur": 0.6115384615384616,
+            "E2E_Hyb": 0.29914529914529914,
+            "ORA_NMI": 0.7566873575969734,
+            "ORA_ARI": 0.46780537344973433,
+            "ORA_Pur": 0.6583333333333333,
+            "ORA_Hyb": 0.5138888888888888
+          },
+          "PRMA_Ours": {
+            "E2E_NMI": 0.7316286336772005,
+            "E2E_ARI": 0.42913397059826797,
+            "E2E_Pur": 0.6121794871794872,
+            "E2E_Hyb": 0.25106837606837606,
+            "ORA_NMI": 0.7585767763426952,
+            "ORA_ARI": 0.4677029178263039,
+            "ORA_Pur": 0.6592948717948718,
+            "ORA_Hyb": 0.5192307692307693
+          }
+        },
+        "crisisnlp_en_open": {
+          "Raw_Encoder": {
+            "E2E_NMI": 0.7176415557352688,
+            "E2E_ARI": 0.515777386114185,
+            "E2E_Pur": 0.6444444444444445,
+            "E2E_Hyb": 0.39012345679012345,
+            "ORA_NMI": 0.7678513770752636,
+            "ORA_ARI": 0.5721272705802651,
+            "ORA_Pur": 0.6811111111111111,
+            "ORA_Hyb": 0.3950617283950617
+          },
+          "ZCA_Whitening": {
+            "E2E_NMI": 0.7135978354955783,
+            "E2E_ARI": 0.504147849837177,
+            "E2E_Pur": 0.6340740740740741,
+            "E2E_Hyb": 0.4111111111111111,
+            "ORA_NMI": 0.7644803846346537,
+            "ORA_ARI": 0.5432645678484318,
+            "ORA_Pur": 0.6637037037037037,
+            "ORA_Hyb": 0.4271604938271605
+          },
+          "LEACE": {
+            "E2E_NMI": 0.7140227361071123,
+            "E2E_ARI": 0.5095134157645529,
+            "E2E_Pur": 0.6333333333333333,
+            "E2E_Hyb": 0.38271604938271603,
+            "ORA_NMI": 0.771217013828171,
+            "ORA_ARI": 0.5680894530269794,
+            "ORA_Pur": 0.6781481481481482,
+            "ORA_Hyb": 0.4382716049382716
+          },
+          "LDA_Global": {
+            "E2E_NMI": 0.7184032328365004,
+            "E2E_ARI": 0.5249116581112814,
+            "E2E_Pur": 0.6614814814814814,
+            "E2E_Hyb": 0.4802469135802469,
+            "ORA_NMI": 0.7748261904301426,
+            "ORA_ARI": 0.6073730136130175,
+            "ORA_Pur": 0.7137037037037037,
+            "ORA_Hyb": 0.5864197530864198
+          },
+          "LDA_WithinParent": {
+            "E2E_NMI": 0.7182938107122221,
+            "E2E_ARI": 0.5214828079736205,
+            "E2E_Pur": 0.6711111111111111,
+            "E2E_Hyb": 0.45308641975308644,
+            "ORA_NMI": 0.7737240358278059,
+            "ORA_ARI": 0.6036023777206668,
+            "ORA_Pur": 0.7225925925925926,
+            "ORA_Hyb": 0.5296296296296297
+          },
+          "Ridge_Global": {
+            "E2E_NMI": 0.7221961612106678,
+            "E2E_ARI": 0.5285843042375117,
+            "E2E_Pur": 0.6618518518518518,
+            "E2E_Hyb": 0.48148148148148145,
+            "ORA_NMI": 0.7803397199119094,
+            "ORA_ARI": 0.6020676541781098,
+            "ORA_Pur": 0.6974074074074074,
+            "ORA_Hyb": 0.5419753086419753
+          },
+          "IA_Global": {
+            "E2E_NMI": 0.7234815718861666,
+            "E2E_ARI": 0.5342257588604655,
+            "E2E_Pur": 0.6648148148148149,
+            "E2E_Hyb": 0.5222222222222223,
+            "ORA_NMI": 0.7841323014286558,
+            "ORA_ARI": 0.6223910253876704,
+            "ORA_Pur": 0.7133333333333334,
+            "ORA_Hyb": 0.6074074074074074
+          },
+          "Ridge_WithinParent": {
+            "E2E_NMI": 0.7332086349433797,
+            "E2E_ARI": 0.555155518437216,
+            "E2E_Pur": 0.69,
+            "E2E_Hyb": 0.6074074074074074,
+            "ORA_NMI": 0.7880670711028988,
+            "ORA_ARI": 0.6344470356958308,
+            "ORA_Pur": 0.7362962962962963,
+            "ORA_Hyb": 0.6407407407407407
+          },
+          "PRMA_Ours": {
+            "E2E_NMI": 0.7302020587087191,
+            "E2E_ARI": 0.5475832023619605,
+            "E2E_Pur": 0.6822222222222222,
+            "E2E_Hyb": 0.591358024691358,
+            "ORA_NMI": 0.7834143018095396,
+            "ORA_ARI": 0.6260138189697199,
+            "ORA_Pur": 0.7144444444444444,
+            "ORA_Hyb": 0.6259259259259259
+          }
+        },
+        "humaid_en_open": {
+          "Raw_Encoder": {
+            "E2E_NMI": 0.6684934657737979,
+            "E2E_ARI": 0.33813231611972844,
+            "E2E_Pur": 0.483974358974359,
+            "E2E_Hyb": 0.29594017094017094,
+            "ORA_NMI": 0.7407815951101422,
+            "ORA_ARI": 0.41648523917249175,
+            "ORA_Pur": 0.5403846153846154,
+            "ORA_Hyb": 0.40705128205128205
+          },
+          "ZCA_Whitening": {
+            "E2E_NMI": 0.67317122547515,
+            "E2E_ARI": 0.35630542926348474,
+            "E2E_Pur": 0.49230769230769234,
+            "E2E_Hyb": 0.29914529914529914,
+            "ORA_NMI": 0.7397376057414886,
+            "ORA_ARI": 0.4023707272416459,
+            "ORA_Pur": 0.5352564102564102,
+            "ORA_Hyb": 0.37713675213675213
+          },
+          "LEACE": {
+            "E2E_NMI": 0.6760870616429553,
+            "E2E_ARI": 0.3634716389807829,
+            "E2E_Pur": 0.49743589743589745,
+            "E2E_Hyb": 0.3173076923076923,
+            "ORA_NMI": 0.7402945946864868,
+            "ORA_ARI": 0.41712530300665623,
+            "ORA_Pur": 0.5371794871794872,
+            "ORA_Hyb": 0.38461538461538464
+          },
+          "LDA_Global": {
+            "E2E_NMI": 0.6743814028949194,
+            "E2E_ARI": 0.3552208103858289,
+            "E2E_Pur": 0.5160256410256411,
+            "E2E_Hyb": 0.32905982905982906,
+            "ORA_NMI": 0.7397321377646071,
+            "ORA_ARI": 0.4339262923058713,
+            "ORA_Pur": 0.5634615384615385,
+            "ORA_Hyb": 0.4155982905982906
+          },
+          "LDA_WithinParent": {
+            "E2E_NMI": 0.6731476997541137,
+            "E2E_ARI": 0.350828637949141,
+            "E2E_Pur": 0.5134615384615384,
+            "E2E_Hyb": 0.31517094017094016,
+            "ORA_NMI": 0.7407063093766152,
+            "ORA_ARI": 0.4358668199454236,
+            "ORA_Pur": 0.5673076923076923,
+            "ORA_Hyb": 0.4519230769230769
+          },
+          "Ridge_Global": {
+            "E2E_NMI": 0.6733525511766201,
+            "E2E_ARI": 0.35300089543239593,
+            "E2E_Pur": 0.5054487179487179,
+            "E2E_Hyb": 0.3386752136752137,
+            "ORA_NMI": 0.7456010819440231,
+            "ORA_ARI": 0.4423462178810348,
+            "ORA_Pur": 0.5608974358974359,
+            "ORA_Hyb": 0.4775641025641026
+          },
+          "IA_Global": {
+            "E2E_NMI": 0.6692447456695794,
+            "E2E_ARI": 0.3468764318229044,
+            "E2E_Pur": 0.5092948717948718,
+            "E2E_Hyb": 0.3194444444444444,
+            "ORA_NMI": 0.7452064610626393,
+            "ORA_ARI": 0.4392580886626885,
+            "ORA_Pur": 0.5618589743589744,
+            "ORA_Hyb": 0.4497863247863248
+          },
+          "Ridge_WithinParent": {
+            "E2E_NMI": 0.6756755784857875,
+            "E2E_ARI": 0.37306959709484533,
+            "E2E_Pur": 0.5259615384615385,
+            "E2E_Hyb": 0.41773504273504275,
+            "ORA_NMI": 0.7486749483927224,
+            "ORA_ARI": 0.4788938397322339,
+            "ORA_Pur": 0.5833333333333334,
+            "ORA_Hyb": 0.5235042735042735
+          },
+          "PRMA_Ours": {
+            "E2E_NMI": 0.6768650820524572,
+            "E2E_ARI": 0.3709475087882984,
+            "E2E_Pur": 0.5237179487179487,
+            "E2E_Hyb": 0.4230769230769231,
+            "ORA_NMI": 0.7489543577014578,
+            "ORA_ARI": 0.46597319003571747,
+            "ORA_Pur": 0.5753205128205128,
+            "ORA_Hyb": 0.5363247863247863
+          }
+        }
+      },
+      "significance": {
+        "crisislext26_en_open": {
+          "Raw_Encoder": {
+            "ORA": {
+              "mcnemar_b_ours_only": 239,
+              "mcnemar_c_base_only": 125,
+              "mcnemar_p": 2.3622159655284686e-09,
+              "hyb_diff": 0.1218,
+              "hyb_boot_ci95": [
+                0.0823,
+                0.1592
+              ],
+              "hyb_boot_p": 0.0,
+              "on_ari_diff": 0.0995,
+              "on_ari_boot_ci95": [
+                0.0676,
+                0.135
+              ],
+              "on_ari_boot_p": 0.0
+            },
+            "E2E": {
+              "mcnemar_b_ours_only": 134,
+              "mcnemar_c_base_only": 154,
+              "mcnemar_p": 0.26285588561876383,
+              "hyb_diff": -0.0214,
+              "hyb_boot_ci95": [
+                -0.0566,
+                0.0118
+              ],
+              "hyb_boot_p": 0.265,
+              "on_ari_diff": 0.0705,
+              "on_ari_boot_ci95": [
+                0.0349,
+                0.1096
+              ],
+              "on_ari_boot_p": 0.0
+            }
+          },
+          "ZCA_Whitening": {
+            "ORA": {
+              "mcnemar_b_ours_only": 287,
+              "mcnemar_c_base_only": 113,
+              "mcnemar_p": 1.4566800867613425e-18,
+              "hyb_diff": 0.1859,
+              "hyb_boot_ci95": [
+                0.1464,
+                0.2244
+              ],
+              "hyb_boot_p": 0.0,
+              "on_ari_diff": 0.1472,
+              "on_ari_boot_ci95": [
+                0.113,
+                0.1856
+              ],
+              "on_ari_boot_p": 0.0
+            },
+            "E2E": {
+              "mcnemar_b_ours_only": 137,
+              "mcnemar_c_base_only": 206,
+              "mcnemar_p": 0.00023055111404611135,
+              "hyb_diff": -0.0737,
+              "hyb_boot_ci95": [
+                -0.1132,
+                -0.0374
+              ],
+              "hyb_boot_p": 0.0,
+              "on_ari_diff": 0.1061,
+              "on_ari_boot_ci95": [
+                0.065,
+                0.1549
+              ],
+              "on_ari_boot_p": 0.0
+            }
+          },
+          "LEACE": {
+            "ORA": {
+              "mcnemar_b_ours_only": 269,
+              "mcnemar_c_base_only": 109,
+              "mcnemar_p": 9.965719493325645e-17,
+              "hyb_diff": 0.1709,
+              "hyb_boot_ci95": [
+                0.1314,
+                0.2084
+              ],
+              "hyb_boot_p": 0.0,
+              "on_ari_diff": 0.128,
+              "on_ari_boot_ci95": [
+                0.0899,
+                0.1691
+              ],
+              "on_ari_boot_p": 0.0
+            },
+            "E2E": {
+              "mcnemar_b_ours_only": 139,
+              "mcnemar_c_base_only": 159,
+              "mcnemar_p": 0.2710253774918802,
+              "hyb_diff": -0.0214,
+              "hyb_boot_ci95": [
+                -0.0577,
+                0.0139
+              ],
+              "hyb_boot_p": 0.27,
+              "on_ari_diff": 0.1074,
+              "on_ari_boot_ci95": [
+                0.0651,
+                0.1563
+              ],
+              "on_ari_boot_p": 0.0
+            }
+          },
+          "LDA_Global": {
+            "ORA": {
+              "mcnemar_b_ours_only": 179,
+              "mcnemar_c_base_only": 85,
+              "mcnemar_p": 7.299435350362961e-09,
+              "hyb_diff": 0.1004,
+              "hyb_boot_ci95": [
+                0.0662,
+                0.1335
+              ],
+              "hyb_boot_p": 0.0,
+              "on_ari_diff": 0.0846,
+              "on_ari_boot_ci95": [
+                0.0533,
+                0.1156
+              ],
+              "on_ari_boot_p": 0.0
+            },
+            "E2E": {
+              "mcnemar_b_ours_only": 100,
+              "mcnemar_c_base_only": 88,
+              "mcnemar_p": 0.42247890957583956,
+              "hyb_diff": 0.0128,
+              "hyb_boot_ci95": [
+                -0.0171,
+                0.0427
+              ],
+              "hyb_boot_p": 0.39,
+              "on_ari_diff": 0.0736,
+              "on_ari_boot_ci95": [
+                0.0396,
+                0.111
+              ],
+              "on_ari_boot_p": 0.0
+            }
+          },
+          "LDA_WithinParent": {
+            "ORA": {
+              "mcnemar_b_ours_only": 211,
+              "mcnemar_c_base_only": 103,
+              "mcnemar_p": 1.0759084901772116e-09,
+              "hyb_diff": 0.1154,
+              "hyb_boot_ci95": [
+                0.078,
+                0.1528
+              ],
+              "hyb_boot_p": 0.0,
+              "on_ari_diff": 0.0985,
+              "on_ari_boot_ci95": [
+                0.069,
+                0.1293
+              ],
+              "on_ari_boot_p": 0.0
+            },
+            "E2E": {
+              "mcnemar_b_ours_only": 140,
+              "mcnemar_c_base_only": 139,
+              "mcnemar_p": 1.0,
+              "hyb_diff": 0.0011,
+              "hyb_boot_ci95": [
+                -0.0342,
+                0.0342
+              ],
+              "hyb_boot_p": 0.955,
+              "on_ari_diff": 0.0676,
+              "on_ari_boot_ci95": [
+                0.0336,
+                0.1052
+              ],
+              "on_ari_boot_p": 0.0
+            }
+          },
+          "Ridge_Global": {
+            "ORA": {
+              "mcnemar_b_ours_only": 161,
+              "mcnemar_c_base_only": 114,
+              "mcnemar_p": 0.005442800476960388,
+              "hyb_diff": 0.0502,
+              "hyb_boot_ci95": [
+                0.016,
+                0.0844
+              ],
+              "hyb_boot_p": 0.007,
+              "on_ari_diff": 0.0751,
+              "on_ari_boot_ci95": [
+                0.0436,
+                0.1128
+              ],
+              "on_ari_boot_p": 0.0
+            },
+            "E2E": {
+              "mcnemar_b_ours_only": 82,
+              "mcnemar_c_base_only": 134,
+              "mcnemar_p": 0.0004917745971359405,
+              "hyb_diff": -0.0556,
+              "hyb_boot_ci95": [
+                -0.0855,
+                -0.0246
+              ],
+              "hyb_boot_p": 0.001,
+              "on_ari_diff": -0.0056,
+              "on_ari_boot_ci95": [
+                -0.0311,
+                0.0242
+              ],
+              "on_ari_boot_p": 0.817
+            }
+          },
+          "IA_Global": {
+            "ORA": {
+              "mcnemar_b_ours_only": 167,
+              "mcnemar_c_base_only": 112,
+              "mcnemar_p": 0.0011863301394036468,
+              "hyb_diff": 0.0588,
+              "hyb_boot_ci95": [
+                0.0246,
+                0.094
+              ],
+              "hyb_boot_p": 0.003,
+              "on_ari_diff": 0.0667,
+              "on_ari_boot_ci95": [
+                0.0371,
+                0.0994
+              ],
+              "on_ari_boot_p": 0.0
+            },
+            "E2E": {
+              "mcnemar_b_ours_only": 131,
+              "mcnemar_c_base_only": 141,
+              "mcnemar_p": 0.5853499610587782,
+              "hyb_diff": -0.0107,
+              "hyb_boot_ci95": [
+                -0.0449,
+                0.0214
+              ],
+              "hyb_boot_p": 0.607,
+              "on_ari_diff": 0.0339,
+              "on_ari_boot_ci95": [
+                0.0054,
+                0.0656
+              ],
+              "on_ari_boot_p": 0.024
+            }
+          },
+          "Ridge_WithinParent": {
+            "ORA": {
+              "mcnemar_b_ours_only": 92,
+              "mcnemar_c_base_only": 87,
+              "mcnemar_p": 0.7650574199487117,
+              "hyb_diff": 0.0053,
+              "hyb_boot_ci95": [
+                -0.0224,
+                0.0353
+              ],
+              "hyb_boot_p": 0.743,
+              "on_ari_diff": -0.0027,
+              "on_ari_boot_ci95": [
+                -0.0221,
+                0.0167
+              ],
+              "on_ari_boot_p": 0.801
+            },
+            "E2E": {
+              "mcnemar_b_ours_only": 28,
+              "mcnemar_c_base_only": 73,
+              "mcnemar_p": 8.635781314660544e-06,
+              "hyb_diff": -0.0481,
+              "hyb_boot_ci95": [
+                -0.0694,
+                -0.0267
+              ],
+              "hyb_boot_p": 0.0,
+              "on_ari_diff": -0.0103,
+              "on_ari_boot_ci95": [
+                -0.0326,
+                0.0134
+              ],
+              "on_ari_boot_p": 0.413
+            }
+          }
+        },
+        "crisisnlp_en_open": {
+          "Raw_Encoder": {
+            "ORA": {
+              "mcnemar_b_ours_only": 205,
+              "mcnemar_c_base_only": 18,
+              "mcnemar_p": 2.332795730675809e-41,
+              "hyb_diff": 0.2309,
+              "hyb_boot_ci95": [
+                0.1988,
+                0.2642
+              ],
+              "hyb_boot_p": 0.0,
+              "on_ari_diff": 0.198,
+              "on_ari_boot_ci95": [
+                0.1559,
+                0.2359
+              ],
+              "on_ari_boot_p": 0.0
+            },
+            "E2E": {
+              "mcnemar_b_ours_only": 170,
+              "mcnemar_c_base_only": 7,
+              "mcnemar_p": 1.0422477784489534e-41,
+              "hyb_diff": 0.2012,
+              "hyb_boot_ci95": [
+                0.1741,
+                0.2309
+              ],
+              "hyb_boot_p": 0.0,
+              "on_ari_diff": 0.1323,
+              "on_ari_boot_ci95": [
+                0.0996,
+                0.164
+              ],
+              "on_ari_boot_p": 0.0
+            }
+          },
+          "ZCA_Whitening": {
+            "ORA": {
+              "mcnemar_b_ours_only": 185,
+              "mcnemar_c_base_only": 24,
+              "mcnemar_p": 5.493083640355073e-32,
+              "hyb_diff": 0.1988,
+              "hyb_boot_ci95": [
+                0.1679,
+                0.2309
+              ],
+              "hyb_boot_p": 0.0,
+              "on_ari_diff": 0.2549,
+              "on_ari_boot_ci95": [
+                0.2159,
+                0.2931
+              ],
+              "on_ari_boot_p": 0.0
+            },
+            "E2E": {
+              "mcnemar_b_ours_only": 160,
+              "mcnemar_c_base_only": 14,
+              "mcnemar_p": 1.4290842513014402e-32,
+              "hyb_diff": 0.1802,
+              "hyb_boot_ci95": [
+                0.1531,
+                0.2099
+              ],
+              "hyb_boot_p": 0.0,
+              "on_ari_diff": 0.1505,
+              "on_ari_boot_ci95": [
+                0.1206,
+                0.1829
+              ],
+              "on_ari_boot_p": 0.0
+            }
+          },
+          "LEACE": {
+            "ORA": {
+              "mcnemar_b_ours_only": 180,
+              "mcnemar_c_base_only": 28,
+              "mcnemar_p": 2.2609868789683944e-28,
+              "hyb_diff": 0.1877,
+              "hyb_boot_ci95": [
+                0.1556,
+                0.221
+              ],
+              "hyb_boot_p": 0.0,
+              "on_ari_diff": 0.1866,
+              "on_ari_boot_ci95": [
+                0.1486,
+                0.2209
+              ],
+              "on_ari_boot_p": 0.0
+            },
+            "E2E": {
+              "mcnemar_b_ours_only": 184,
+              "mcnemar_c_base_only": 15,
+              "mcnemar_p": 3.663646404081321e-38,
+              "hyb_diff": 0.2086,
+              "hyb_boot_ci95": [
+                0.1802,
+                0.2407
+              ],
+              "hyb_boot_p": 0.0,
+              "on_ari_diff": 0.1416,
+              "on_ari_boot_ci95": [
+                0.1113,
+                0.1731
+              ],
+              "on_ari_boot_p": 0.0
+            }
+          },
+          "LDA_Global": {
+            "ORA": {
+              "mcnemar_b_ours_only": 87,
+              "mcnemar_c_base_only": 55,
+              "mcnemar_p": 0.00904324671420593,
+              "hyb_diff": 0.0395,
+              "hyb_boot_ci95": [
+                0.0111,
+                0.0654
+              ],
+              "hyb_boot_p": 0.003,
+              "on_ari_diff": 0.0732,
+              "on_ari_boot_ci95": [
+                0.0353,
+                0.1058
+              ],
+              "on_ari_boot_p": 0.0
+            },
+            "E2E": {
+              "mcnemar_b_ours_only": 107,
+              "mcnemar_c_base_only": 17,
+              "mcnemar_p": 3.844379295661284e-17,
+              "hyb_diff": 0.1111,
+              "hyb_boot_ci95": [
+                0.0864,
+                0.1383
+              ],
+              "hyb_boot_p": 0.0,
+              "on_ari_diff": 0.1104,
+              "on_ari_boot_ci95": [
+                0.0765,
+                0.1426
+              ],
+              "on_ari_boot_p": 0.0
+            }
+          },
+          "LDA_WithinParent": {
+            "ORA": {
+              "mcnemar_b_ours_only": 134,
+              "mcnemar_c_base_only": 56,
+              "mcnemar_p": 1.4704952699915297e-08,
+              "hyb_diff": 0.0963,
+              "hyb_boot_ci95": [
+                0.0642,
+                0.1284
+              ],
+              "hyb_boot_p": 0.0,
+              "on_ari_diff": 0.1021,
+              "on_ari_boot_ci95": [
+                0.0532,
+                0.1426
+              ],
+              "on_ari_boot_p": 0.0
+            },
+            "E2E": {
+              "mcnemar_b_ours_only": 132,
+              "mcnemar_c_base_only": 20,
+              "mcnemar_p": 1.983984578134213e-21,
+              "hyb_diff": 0.1383,
+              "hyb_boot_ci95": [
+                0.1099,
+                0.1679
+              ],
+              "hyb_boot_p": 0.0,
+              "on_ari_diff": 0.1305,
+              "on_ari_boot_ci95": [
+                0.0893,
+                0.1631
+              ],
+              "on_ari_boot_p": 0.0
+            }
+          },
+          "Ridge_Global": {
+            "ORA": {
+              "mcnemar_b_ours_only": 103,
+              "mcnemar_c_base_only": 35,
+              "mcnemar_p": 5.7955033311319895e-09,
+              "hyb_diff": 0.084,
+              "hyb_boot_ci95": [
+                0.0568,
+                0.1111
+              ],
+              "hyb_boot_p": 0.0,
+              "on_ari_diff": 0.0815,
+              "on_ari_boot_ci95": [
+                0.0453,
+                0.1189
+              ],
+              "on_ari_boot_p": 0.0
+            },
+            "E2E": {
+              "mcnemar_b_ours_only": 110,
+              "mcnemar_c_base_only": 21,
+              "mcnemar_p": 9.432004555623528e-16,
+              "hyb_diff": 0.1099,
+              "hyb_boot_ci95": [
+                0.084,
+                0.1383
+              ],
+              "hyb_boot_p": 0.0,
+              "on_ari_diff": 0.0766,
+              "on_ari_boot_ci95": [
+                0.0442,
+                0.1095
+              ],
+              "on_ari_boot_p": 0.0
+            }
+          },
+          "IA_Global": {
+            "ORA": {
+              "mcnemar_b_ours_only": 47,
+              "mcnemar_c_base_only": 32,
+              "mcnemar_p": 0.11466035574580133,
+              "hyb_diff": 0.0185,
+              "hyb_boot_ci95": [
+                -0.0025,
+                0.0383
+              ],
+              "hyb_boot_p": 0.1,
+              "on_ari_diff": 0.0153,
+              "on_ari_boot_ci95": [
+                -0.0169,
+                0.0474
+              ],
+              "on_ari_boot_p": 0.374
+            },
+            "E2E": {
+              "mcnemar_b_ours_only": 69,
+              "mcnemar_c_base_only": 13,
+              "mcnemar_p": 2.255847494246734e-10,
+              "hyb_diff": 0.0691,
+              "hyb_boot_ci95": [
+                0.0494,
+                0.0926
+              ],
+              "hyb_boot_p": 0.0,
+              "on_ari_diff": 0.0553,
+              "on_ari_boot_ci95": [
+                0.0343,
+                0.0785
+              ],
+              "on_ari_boot_p": 0.0
+            }
+          },
+          "Ridge_WithinParent": {
+            "ORA": {
+              "mcnemar_b_ours_only": 56,
+              "mcnemar_c_base_only": 68,
+              "mcnemar_p": 0.3232476471849844,
+              "hyb_diff": -0.0148,
+              "hyb_boot_ci95": [
+                -0.0395,
+                0.0136
+              ],
+              "hyb_boot_p": 0.298,
+              "on_ari_diff": -0.0303,
+              "on_ari_boot_ci95": [
+                -0.064,
+                0.0041
+              ],
+              "on_ari_boot_p": 0.08
+            },
+            "E2E": {
+              "mcnemar_b_ours_only": 13,
+              "mcnemar_c_base_only": 26,
+              "mcnemar_p": 0.05325191409792752,
+              "hyb_diff": -0.016,
+              "hyb_boot_ci95": [
+                -0.0309,
+                -0.0012
+              ],
+              "hyb_boot_p": 0.041,
+              "on_ari_diff": -0.0276,
+              "on_ari_boot_ci95": [
+                -0.0519,
+                -0.0042
+              ],
+              "on_ari_boot_p": 0.026
+            }
+          }
+        },
+        "humaid_en_open": {
+          "Raw_Encoder": {
+            "ORA": {
+              "mcnemar_b_ours_only": 184,
+              "mcnemar_c_base_only": 63,
+              "mcnemar_p": 6.321857348040717e-15,
+              "hyb_diff": 0.1293,
+              "hyb_boot_ci95": [
+                0.0962,
+                0.1603
+              ],
+              "hyb_boot_p": 0.0,
+              "on_ari_diff": 0.1309,
+              "on_ari_boot_ci95": [
+                0.0941,
+                0.1712
+              ],
+              "on_ari_boot_p": 0.0
+            },
+            "E2E": {
+              "mcnemar_b_ours_only": 173,
+              "mcnemar_c_base_only": 54,
+              "mcnemar_p": 1.0142810575210316e-15,
+              "hyb_diff": 0.1271,
+              "hyb_boot_ci95": [
+                0.0972,
+                0.1571
+              ],
+              "hyb_boot_p": 0.0,
+              "on_ari_diff": 0.1136,
+              "on_ari_boot_ci95": [
+                0.0777,
+                0.1521
+              ],
+              "on_ari_boot_p": 0.0
+            }
+          },
+          "ZCA_Whitening": {
+            "ORA": {
+              "mcnemar_b_ours_only": 226,
+              "mcnemar_c_base_only": 77,
+              "mcnemar_p": 3.772259411162997e-18,
+              "hyb_diff": 0.1592,
+              "hyb_boot_ci95": [
+                0.125,
+                0.1955
+              ],
+              "hyb_boot_p": 0.0,
+              "on_ari_diff": 0.1566,
+              "on_ari_boot_ci95": [
+                0.1225,
+                0.1984
+              ],
+              "on_ari_boot_p": 0.0
+            },
+            "E2E": {
+              "mcnemar_b_ours_only": 167,
+              "mcnemar_c_base_only": 51,
+              "mcnemar_p": 1.3791619257097805e-15,
+              "hyb_diff": 0.1239,
+              "hyb_boot_ci95": [
+                0.0951,
+                0.1538
+              ],
+              "hyb_boot_p": 0.0,
+              "on_ari_diff": 0.0698,
+              "on_ari_boot_ci95": [
+                0.0339,
+                0.1106
+              ],
+              "on_ari_boot_p": 0.0
+            }
+          },
+          "LEACE": {
+            "ORA": {
+              "mcnemar_b_ours_only": 201,
+              "mcnemar_c_base_only": 59,
+              "mcnemar_p": 2.6472550989341127e-19,
+              "hyb_diff": 0.1517,
+              "hyb_boot_ci95": [
+                0.1197,
+                0.1838
+              ],
+              "hyb_boot_p": 0.0,
+              "on_ari_diff": 0.1289,
+              "on_ari_boot_ci95": [
+                0.0937,
+                0.1681
+              ],
+              "on_ari_boot_p": 0.0
+            },
+            "E2E": {
+              "mcnemar_b_ours_only": 158,
+              "mcnemar_c_base_only": 59,
+              "mcnemar_p": 1.2676059124257306e-11,
+              "hyb_diff": 0.1058,
+              "hyb_boot_ci95": [
+                0.0759,
+                0.1346
+              ],
+              "hyb_boot_p": 0.0,
+              "on_ari_diff": 0.0571,
+              "on_ari_boot_ci95": [
+                0.0213,
+                0.0964
+              ],
+              "on_ari_boot_p": 0.001
+            }
+          },
+          "LDA_Global": {
+            "ORA": {
+              "mcnemar_b_ours_only": 193,
+              "mcnemar_c_base_only": 80,
+              "mcnemar_p": 6.080905184976578e-12,
+              "hyb_diff": 0.1207,
+              "hyb_boot_ci95": [
+                0.0855,
+                0.1538
+              ],
+              "hyb_boot_p": 0.0,
+              "on_ari_diff": 0.094,
+              "on_ari_boot_ci95": [
+                0.0478,
+                0.1405
+              ],
+              "on_ari_boot_p": 0.0
+            },
+            "E2E": {
+              "mcnemar_b_ours_only": 165,
+              "mcnemar_c_base_only": 77,
+              "mcnemar_p": 1.569428407028179e-08,
+              "hyb_diff": 0.094,
+              "hyb_boot_ci95": [
+                0.063,
+                0.1271
+              ],
+              "hyb_boot_p": 0.0,
+              "on_ari_diff": 0.0801,
+              "on_ari_boot_ci95": [
+                0.0405,
+                0.1186
+              ],
+              "on_ari_boot_p": 0.0
+            }
+          },
+          "LDA_WithinParent": {
+            "ORA": {
+              "mcnemar_b_ours_only": 171,
+              "mcnemar_c_base_only": 92,
+              "mcnemar_p": 1.2690597120762461e-06,
+              "hyb_diff": 0.0844,
+              "hyb_boot_ci95": [
+                0.0491,
+                0.1165
+              ],
+              "hyb_boot_p": 0.0,
+              "on_ari_diff": 0.0881,
+              "on_ari_boot_ci95": [
+                0.0437,
+                0.1315
+              ],
+              "on_ari_boot_p": 0.001
+            },
+            "E2E": {
+              "mcnemar_b_ours_only": 162,
+              "mcnemar_c_base_only": 61,
+              "mcnemar_p": 9.419757324544338e-12,
+              "hyb_diff": 0.1079,
+              "hyb_boot_ci95": [
+                0.0769,
+                0.1389
+              ],
+              "hyb_boot_p": 0.0,
+              "on_ari_diff": 0.0884,
+              "on_ari_boot_ci95": [
+                0.0496,
+                0.1256
+              ],
+              "on_ari_boot_p": 0.0
+            }
+          },
+          "Ridge_Global": {
+            "ORA": {
+              "mcnemar_b_ours_only": 99,
+              "mcnemar_c_base_only": 44,
+              "mcnemar_p": 4.887162472052792e-06,
+              "hyb_diff": 0.0588,
+              "hyb_boot_ci95": [
+                0.0342,
+                0.0834
+              ],
+              "hyb_boot_p": 0.0,
+              "on_ari_diff": 0.069,
+              "on_ari_boot_ci95": [
+                0.0362,
+                0.1024
+              ],
+              "on_ari_boot_p": 0.0
+            },
+            "E2E": {
+              "mcnemar_b_ours_only": 135,
+              "mcnemar_c_base_only": 56,
+              "mcnemar_p": 1.0351567491594565e-08,
+              "hyb_diff": 0.0844,
+              "hyb_boot_ci95": [
+                0.0566,
+                0.1122
+              ],
+              "hyb_boot_p": 0.0,
+              "on_ari_diff": 0.0757,
+              "on_ari_boot_ci95": [
+                0.048,
+                0.1056
+              ],
+              "on_ari_boot_p": 0.0
+            }
+          },
+          "IA_Global": {
+            "ORA": {
+              "mcnemar_b_ours_only": 133,
+              "mcnemar_c_base_only": 52,
+              "mcnemar_p": 2.2675375242635605e-09,
+              "hyb_diff": 0.0865,
+              "hyb_boot_ci95": [
+                0.0588,
+                0.1143
+              ],
+              "hyb_boot_p": 0.0,
+              "on_ari_diff": 0.0774,
+              "on_ari_boot_ci95": [
+                0.0415,
+                0.1164
+              ],
+              "on_ari_boot_p": 0.0
+            },
+            "E2E": {
+              "mcnemar_b_ours_only": 111,
+              "mcnemar_c_base_only": 14,
+              "mcnemar_p": 6.572234867765595e-20,
+              "hyb_diff": 0.1036,
+              "hyb_boot_ci95": [
+                0.0812,
+                0.1271
+              ],
+              "hyb_boot_p": 0.0,
+              "on_ari_diff": 0.0895,
+              "on_ari_boot_ci95": [
+                0.0617,
+                0.1169
+              ],
+              "on_ari_boot_p": 0.0
+            }
+          },
+          "Ridge_WithinParent": {
+            "ORA": {
+              "mcnemar_b_ours_only": 42,
+              "mcnemar_c_base_only": 30,
+              "mcnemar_p": 0.1945051658673991,
+              "hyb_diff": 0.0128,
+              "hyb_boot_ci95": [
+                -0.0053,
+                0.031
+              ],
+              "hyb_boot_p": 0.161,
+              "on_ari_diff": -0.0412,
+              "on_ari_boot_ci95": [
+                -0.0709,
+                -0.0122
+              ],
+              "on_ari_boot_p": 0.004
+            },
+            "E2E": {
+              "mcnemar_b_ours_only": 46,
+              "mcnemar_c_base_only": 41,
+              "mcnemar_p": 0.6682849967188076,
+              "hyb_diff": 0.0053,
+              "hyb_boot_ci95": [
+                -0.0139,
+                0.0256
+              ],
+              "hyb_boot_p": 0.616,
+              "on_ari_diff": -0.0061,
+              "on_ari_boot_ci95": [
+                -0.0351,
+                0.0224
+              ],
+              "on_ari_boot_p": 0.625
+            }
+          }
+        },
+        "pooled_3bench": {
+          "Raw_Encoder": {
+            "ORA": {
+              "mcnemar_b_ours_only": 628,
+              "mcnemar_c_base_only": 206,
+              "mcnemar_p": 2.490239057002339e-50,
+              "hyb_diff": 0.1573,
+              "hyb_boot_ci95": [
+                0.1368,
+                0.179
+              ],
+              "hyb_boot_p": 0.0,
+              "on_ari_diff": 0.1256,
+              "on_ari_boot_ci95": [
+                0.1053,
+                0.1485
+              ],
+              "on_ari_boot_p": 0.0
+            },
+            "E2E": {
+              "mcnemar_b_ours_only": 477,
+              "mcnemar_c_base_only": 215,
+              "mcnemar_p": 9.705422404165571e-24,
+              "hyb_diff": 0.0977,
+              "hyb_boot_ci95": [
+                0.0787,
+                0.1163
+              ],
+              "hyb_boot_p": 0.0,
+              "on_ari_diff": 0.0879,
+              "on_ari_boot_ci95": [
+                0.0699,
+                0.1103
+              ],
+              "on_ari_boot_p": 0.0
+            }
+          },
+          "ZCA_Whitening": {
+            "ORA": {
+              "mcnemar_b_ours_only": 698,
+              "mcnemar_c_base_only": 214,
+              "mcnemar_p": 1.6186411917367222e-60,
+              "hyb_diff": 0.1805,
+              "hyb_boot_ci95": [
+                0.1596,
+                0.2017
+              ],
+              "hyb_boot_p": 0.0,
+              "on_ari_diff": 0.1622,
+              "on_ari_boot_ci95": [
+                0.1416,
+                0.1853
+              ],
+              "on_ari_boot_p": 0.0
+            },
+            "E2E": {
+              "mcnemar_b_ours_only": 464,
+              "mcnemar_c_base_only": 271,
+              "mcnemar_p": 1.0598539798361432e-12,
+              "hyb_diff": 0.072,
+              "hyb_boot_ci95": [
+                0.0518,
+                0.0914
+              ],
+              "hyb_boot_p": 0.0,
+              "on_ari_diff": 0.0925,
+              "on_ari_boot_ci95": [
+                0.0724,
+                0.117
+              ],
+              "on_ari_boot_p": 0.0
+            }
+          },
+          "LEACE": {
+            "ORA": {
+              "mcnemar_b_ours_only": 650,
+              "mcnemar_c_base_only": 196,
+              "mcnemar_p": 1.4995561353964355e-57,
+              "hyb_diff": 0.1693,
+              "hyb_boot_ci95": [
+                0.1484,
+                0.1902
+              ],
+              "hyb_boot_p": 0.0,
+              "on_ari_diff": 0.1331,
+              "on_ari_boot_ci95": [
+                0.1123,
+                0.1564
+              ],
+              "on_ari_boot_p": 0.0
+            },
+            "E2E": {
+              "mcnemar_b_ours_only": 481,
+              "mcnemar_c_base_only": 233,
+              "mcnemar_p": 9.7219510446158e-21,
+              "hyb_diff": 0.0925,
+              "hyb_boot_ci95": [
+                0.0723,
+                0.1111
+              ],
+              "hyb_boot_p": 0.0,
+              "on_ari_diff": 0.0878,
+              "on_ari_boot_ci95": [
+                0.0667,
+                0.1118
+              ],
+              "on_ari_boot_p": 0.0
+            }
+          },
+          "LDA_Global": {
+            "ORA": {
+              "mcnemar_b_ours_only": 459,
+              "mcnemar_c_base_only": 220,
+              "mcnemar_p": 2.6973334619022948e-20,
+              "hyb_diff": 0.0891,
+              "hyb_boot_ci95": [
+                0.0701,
+                0.1089
+              ],
+              "hyb_boot_p": 0.0,
+              "on_ari_diff": 0.0833,
+              "on_ari_boot_ci95": [
+                0.0618,
+                0.1034
+              ],
+              "on_ari_boot_p": 0.0
+            },
+            "E2E": {
+              "mcnemar_b_ours_only": 372,
+              "mcnemar_c_base_only": 182,
+              "mcnemar_p": 5.064779279349845e-16,
+              "hyb_diff": 0.0708,
+              "hyb_boot_ci95": [
+                0.0537,
+                0.0876
+              ],
+              "hyb_boot_p": 0.0,
+              "on_ari_diff": 0.0756,
+              "on_ari_boot_ci95": [
+                0.0552,
+                0.0964
+              ],
+              "on_ari_boot_p": 0.0
+            }
+          },
+          "LDA_WithinParent": {
+            "ORA": {
+              "mcnemar_b_ours_only": 516,
+              "mcnemar_c_base_only": 251,
+              "mcnemar_p": 5.9852417421228365e-22,
+              "hyb_diff": 0.0988,
+              "hyb_boot_ci95": [
+                0.0772,
+                0.1197
+              ],
+              "hyb_boot_p": 0.0,
+              "on_ari_diff": 0.0962,
+              "on_ari_boot_ci95": [
+                0.0743,
+                0.1182
+              ],
+              "on_ari_boot_p": 0.0
+            },
+            "E2E": {
+              "mcnemar_b_ours_only": 434,
+              "mcnemar_c_base_only": 220,
+              "mcnemar_p": 4.2986298823668236e-17,
+              "hyb_diff": 0.0798,
+              "hyb_boot_ci95": [
+                0.06,
+                0.0984
+              ],
+              "hyb_boot_p": 0.0,
+              "on_ari_diff": 0.0779,
+              "on_ari_boot_ci95": [
+                0.0569,
+                0.0994
+              ],
+              "on_ari_boot_p": 0.0
+            }
+          },
+          "Ridge_Global": {
+            "ORA": {
+              "mcnemar_b_ours_only": 363,
+              "mcnemar_c_base_only": 193,
+              "mcnemar_p": 5.078003797323249e-13,
+              "hyb_diff": 0.0634,
+              "hyb_boot_ci95": [
+                0.0459,
+                0.0802
+              ],
+              "hyb_boot_p": 0.0,
+              "on_ari_diff": 0.0681,
+              "on_ari_boot_ci95": [
+                0.0498,
+                0.0899
+              ],
+              "on_ari_boot_p": 0.0
+            },
+            "E2E": {
+              "mcnemar_b_ours_only": 327,
+              "mcnemar_c_base_only": 211,
+              "mcnemar_p": 6.477164074191167e-07,
+              "hyb_diff": 0.0433,
+              "hyb_boot_ci95": [
+                0.0261,
+                0.0597
+              ],
+              "hyb_boot_p": 0.0,
+              "on_ari_diff": 0.0373,
+              "on_ari_boot_ci95": [
+                0.021,
+                0.0558
+              ],
+              "on_ari_boot_p": 0.0
+            }
+          },
+          "IA_Global": {
+            "ORA": {
+              "mcnemar_b_ours_only": 347,
+              "mcnemar_c_base_only": 196,
+              "mcnemar_p": 9.281867904498427e-11,
+              "hyb_diff": 0.0563,
+              "hyb_boot_ci95": [
+                0.0391,
+                0.0731
+              ],
+              "hyb_boot_p": 0.0,
+              "on_ari_diff": 0.0557,
+              "on_ari_boot_ci95": [
+                0.0379,
+                0.0758
+              ],
+              "on_ari_boot_p": 0.0
+            },
+            "E2E": {
+              "mcnemar_b_ours_only": 311,
+              "mcnemar_c_base_only": 168,
+              "mcnemar_p": 6.315490720882176e-11,
+              "hyb_diff": 0.0533,
+              "hyb_boot_ci95": [
+                0.0377,
+                0.0686
+              ],
+              "hyb_boot_p": 0.0,
+              "on_ari_diff": 0.0449,
+              "on_ari_boot_ci95": [
+                0.0298,
+                0.0618
+              ],
+              "on_ari_boot_p": 0.0
+            }
+          },
+          "Ridge_WithinParent": {
+            "ORA": {
+              "mcnemar_b_ours_only": 190,
+              "mcnemar_c_base_only": 185,
+              "mcnemar_p": 0.836388654514177,
+              "hyb_diff": 0.0019,
+              "hyb_boot_ci95": [
+                -0.0127,
+                0.016
+              ],
+              "hyb_boot_p": 0.826,
+              "on_ari_diff": -0.0197,
+              "on_ari_boot_ci95": [
+                -0.0347,
+                -0.0054
+              ],
+              "on_ari_boot_p": 0.009
+            },
+            "E2E": {
+              "mcnemar_b_ours_only": 87,
+              "mcnemar_c_base_only": 140,
+              "mcnemar_p": 0.0005293367138093001,
+              "hyb_diff": -0.0198,
+              "hyb_boot_ci95": [
+                -0.0309,
+                -0.0089
+              ],
+              "hyb_boot_p": 0.0,
+              "on_ari_diff": -0.0155,
+              "on_ari_boot_ci95": [
+                -0.0288,
+                -0.0013
+              ],
+              "on_ari_boot_p": 0.025
+            }
+          }
+        }
+      },
+      "macro_avg": {
+        "Raw_Encoder": {
+          "E2E_NMI": 0.7056455744078095,
+          "E2E_ARI": 0.42525791974795496,
+          "E2E_Pur": 0.5673789173789174,
+          "E2E_Hyb": 0.31949984172206397,
+          "ORA_NMI": 0.7532450988484981,
+          "ORA_ARI": 0.4754781720602698,
+          "ORA_Pur": 0.6093019943019943,
+          "ORA_Hyb": 0.399849635960747
+        },
+        "ZCA_Whitening": {
+          "E2E_NMI": 0.7060192930628723,
+          "E2E_ARI": 0.42567320724099256,
+          "E2E_Pur": 0.5685161443494777,
+          "E2E_Hyb": 0.34501424501424505,
+          "ORA_NMI": 0.7513898428778845,
+          "ORA_ARI": 0.4536757558174966,
+          "ORA_Pur": 0.5957003798670465,
+          "ORA_Hyb": 0.37921019309908194
+        },
+        "LEACE": {
+          "E2E_NMI": 0.7074021005853401,
+          "E2E_ARI": 0.42950010077249406,
+          "E2E_Pur": 0.5728632478632479,
+          "E2E_Hyb": 0.32415321304210193,
+          "ORA_NMI": 0.7533385816223541,
+          "ORA_ARI": 0.4698360389748936,
+          "ORA_Pur": 0.6073528015194681,
+          "ORA_Hyb": 0.39039252928141815
+        },
+        "LDA_Global": {
+          "E2E_NMI": 0.7063657836499359,
+          "E2E_ARI": 0.432068049943466,
+          "E2E_Pur": 0.5869468186134853,
+          "E2E_Hyb": 0.3491848686293131,
+          "ORA_NMI": 0.7537787165163644,
+          "ORA_ARI": 0.493846393211753,
+          "ORA_Pur": 0.6361918328584996,
+          "ORA_Hyb": 0.47360715416270976
+        },
+        "LDA_WithinParent": {
+          "E2E_NMI": 0.7062375912246944,
+          "E2E_ARI": 0.430522022618189,
+          "E2E_Pur": 0.5865242165242165,
+          "E2E_Hyb": 0.3394191199746755,
+          "ORA_NMI": 0.7547054386084163,
+          "ORA_ARI": 0.49183195628729676,
+          "ORA_Pur": 0.6370180436847103,
+          "ORA_Hyb": 0.4617996201329535
+        },
+        "Ridge_Global": {
+          "E2E_NMI": 0.7087830481722341,
+          "E2E_ARI": 0.44009920078358805,
+          "E2E_Pur": 0.5874976258309591,
+          "E2E_Hyb": 0.37559354226020886,
+          "ORA_NMI": 0.7602796471539316,
+          "ORA_ARI": 0.4968766466872669,
+          "ORA_Pur": 0.6262725546058879,
+          "ORA_Hyb": 0.4961855017410573
+        },
+        "IA_Global": {
+          "E2E_NMI": 0.7075629563728455,
+          "E2E_ARI": 0.4365972636511117,
+          "E2E_Pur": 0.5850664767331434,
+          "E2E_Hyb": 0.36780626780626785,
+          "ORA_NMI": 0.7608075558390004,
+          "ORA_ARI": 0.503613911356612,
+          "ORA_Pur": 0.6321153846153846,
+          "ORA_Hyb": 0.5058879392212725
+        },
+        "Ridge_WithinParent": {
+          "E2E_NMI": 0.7135345270477917,
+          "E2E_ARI": 0.45448798220784514,
+          "E2E_Pur": 0.6091666666666667,
+          "E2E_Hyb": 0.44142924976258313,
+          "ORA_NMI": 0.7644764590308649,
+          "ORA_ARI": 0.5270487496259331,
+          "ORA_Pur": 0.659320987654321,
+          "ORA_Hyb": 0.559377967711301
+        },
+        "PRMA_Ours": {
+          "E2E_NMI": 0.7128985914794589,
+          "E2E_ARI": 0.4492215605828423,
+          "E2E_Pur": 0.606039886039886,
+          "E2E_Hyb": 0.4218344412788857,
+          "ORA_NMI": 0.7636484786178975,
+          "ORA_ARI": 0.5198966422772471,
+          "ORA_Pur": 0.6496866096866096,
+          "ORA_Hyb": 0.5604938271604939
+        }
+      }
+    },
+    "all_mpnet_base_v2": {
+      "model_id": "sentence-transformers/all-mpnet-base-v2",
+      "prefix": "",
+      "datasets": {
+        "crisislext26_en_open": {
+          "Raw_Encoder": {
+            "E2E_NMI": 0.7291561963844694,
+            "E2E_ARI": 0.4152423414035619,
+            "E2E_Pur": 0.5740384615384615,
+            "E2E_Hyb": 0.29594017094017094,
+            "ORA_NMI": 0.7490662275697506,
+            "ORA_ARI": 0.41813266356232676,
+            "ORA_Pur": 0.5935897435897436,
+            "ORA_Hyb": 0.3141025641025641
+          },
+          "ZCA_Whitening": {
+            "E2E_NMI": 0.7295927051658957,
+            "E2E_ARI": 0.4169475098369435,
+            "E2E_Pur": 0.5733974358974359,
+            "E2E_Hyb": 0.3002136752136752,
+            "ORA_NMI": 0.7463742975566485,
+            "ORA_ARI": 0.426156342465679,
+            "ORA_Pur": 0.5967948717948718,
+            "ORA_Hyb": 0.36645299145299143
+          },
+          "LEACE": {
+            "E2E_NMI": 0.728840224981473,
+            "E2E_ARI": 0.41273733363857257,
+            "E2E_Pur": 0.5807692307692308,
+            "E2E_Hyb": 0.27136752136752135,
+            "ORA_NMI": 0.7476699762358555,
+            "ORA_ARI": 0.4311571909881908,
+            "ORA_Pur": 0.6048076923076923,
+            "ORA_Hyb": 0.344017094017094
+          },
+          "LDA_Global": {
+            "E2E_NMI": 0.7235277814826185,
+            "E2E_ARI": 0.4062772726212655,
+            "E2E_Pur": 0.5798076923076924,
+            "E2E_Hyb": 0.27350427350427353,
+            "ORA_NMI": 0.7478246937757684,
+            "ORA_ARI": 0.4280208598144671,
+            "ORA_Pur": 0.6128205128205129,
+            "ORA_Hyb": 0.405982905982906
+          },
+          "LDA_WithinParent": {
+            "E2E_NMI": 0.7268112092554657,
+            "E2E_ARI": 0.40904008073300285,
+            "E2E_Pur": 0.5810897435897436,
+            "E2E_Hyb": 0.2767094017094017,
+            "ORA_NMI": 0.7478342622501218,
+            "ORA_ARI": 0.4286259329574043,
+            "ORA_Pur": 0.6166666666666667,
+            "ORA_Hyb": 0.3974358974358974
+          },
+          "Ridge_Global": {
+            "E2E_NMI": 0.7290812764341484,
+            "E2E_ARI": 0.42184511976975997,
+            "E2E_Pur": 0.6006410256410256,
+            "E2E_Hyb": 0.3002136752136752,
+            "ORA_NMI": 0.7526959066777227,
+            "ORA_ARI": 0.43122851889469815,
+            "ORA_Pur": 0.625,
+            "ORA_Hyb": 0.405982905982906
+          },
+          "IA_Global": {
+            "E2E_NMI": 0.7308411919551465,
+            "E2E_ARI": 0.42373849833680693,
+            "E2E_Pur": 0.5849358974358975,
+            "E2E_Hyb": 0.3162393162393162,
+            "ORA_NMI": 0.7516325641938824,
+            "ORA_ARI": 0.4378738311904481,
+            "ORA_Pur": 0.6185897435897436,
+            "ORA_Hyb": 0.44551282051282054
+          },
+          "Ridge_WithinParent": {
+            "E2E_NMI": 0.7328968496089893,
+            "E2E_ARI": 0.4306807900547528,
+            "E2E_Pur": 0.6291666666666667,
+            "E2E_Hyb": 0.37393162393162394,
+            "ORA_NMI": 0.7559210845068225,
+            "ORA_ARI": 0.470495010595298,
+            "ORA_Pur": 0.6650641025641025,
+            "ORA_Hyb": 0.563034188034188
+          },
+          "PRMA_Ours": {
+            "E2E_NMI": 0.7333881567636377,
+            "E2E_ARI": 0.43382311747025265,
+            "E2E_Pur": 0.6224358974358974,
+            "E2E_Hyb": 0.40064102564102566,
+            "ORA_NMI": 0.7567408653408494,
+            "ORA_ARI": 0.4666537902280063,
+            "ORA_Pur": 0.658974358974359,
+            "ORA_Hyb": 0.5512820512820513
+          }
+        },
+        "crisisnlp_en_open": {
+          "Raw_Encoder": {
+            "E2E_NMI": 0.717274399435104,
+            "E2E_ARI": 0.4963701020481456,
+            "E2E_Pur": 0.6381481481481481,
+            "E2E_Hyb": 0.4148148148148148,
+            "ORA_NMI": 0.7734448381974525,
+            "ORA_ARI": 0.5721995021481153,
+            "ORA_Pur": 0.6885185185185185,
+            "ORA_Hyb": 0.4901234567901235
+          },
+          "ZCA_Whitening": {
+            "E2E_NMI": 0.7138193074997178,
+            "E2E_ARI": 0.4920079683711766,
+            "E2E_Pur": 0.6266666666666667,
+            "E2E_Hyb": 0.41728395061728396,
+            "ORA_NMI": 0.7717987632085672,
+            "ORA_ARI": 0.5436551294892377,
+            "ORA_Pur": 0.6651851851851852,
+            "ORA_Hyb": 0.44938271604938274
+          },
+          "LEACE": {
+            "E2E_NMI": 0.7172183120837726,
+            "E2E_ARI": 0.5025819230701024,
+            "E2E_Pur": 0.6340740740740741,
+            "E2E_Hyb": 0.39382716049382716,
+            "ORA_NMI": 0.7732344418802554,
+            "ORA_ARI": 0.5629367177690685,
+            "ORA_Pur": 0.6751851851851852,
+            "ORA_Hyb": 0.45185185185185184
+          },
+          "LDA_Global": {
+            "E2E_NMI": 0.7168027102455415,
+            "E2E_ARI": 0.5024074186597212,
+            "E2E_Pur": 0.6466666666666666,
+            "E2E_Hyb": 0.4283950617283951,
+            "ORA_NMI": 0.7717892095363984,
+            "ORA_ARI": 0.5767099010379183,
+            "ORA_Pur": 0.6940740740740741,
+            "ORA_Hyb": 0.45555555555555555
+          },
+          "LDA_WithinParent": {
+            "E2E_NMI": 0.7147884020456508,
+            "E2E_ARI": 0.520419782356412,
+            "E2E_Pur": 0.6555555555555556,
+            "E2E_Hyb": 0.445679012345679,
+            "ORA_NMI": 0.7738694585955443,
+            "ORA_ARI": 0.5899150185868778,
+            "ORA_Pur": 0.7022222222222222,
+            "ORA_Hyb": 0.46296296296296297
+          },
+          "Ridge_Global": {
+            "E2E_NMI": 0.721214836831343,
+            "E2E_ARI": 0.5169077626134656,
+            "E2E_Pur": 0.6503703703703704,
+            "E2E_Hyb": 0.45925925925925926,
+            "ORA_NMI": 0.7756510831124429,
+            "ORA_ARI": 0.5890925094473749,
+            "ORA_Pur": 0.687037037037037,
+            "ORA_Hyb": 0.4876543209876543
+          },
+          "IA_Global": {
+            "E2E_NMI": 0.7216413539432087,
+            "E2E_ARI": 0.5235445643696289,
+            "E2E_Pur": 0.6518518518518519,
+            "E2E_Hyb": 0.45925925925925926,
+            "ORA_NMI": 0.7765097571786109,
+            "ORA_ARI": 0.5801396619835777,
+            "ORA_Pur": 0.687037037037037,
+            "ORA_Hyb": 0.5172839506172839
+          },
+          "Ridge_WithinParent": {
+            "E2E_NMI": 0.7283144278023282,
+            "E2E_ARI": 0.5434127838119324,
+            "E2E_Pur": 0.6781481481481482,
+            "E2E_Hyb": 0.571604938271605,
+            "ORA_NMI": 0.7843913840250335,
+            "ORA_ARI": 0.6097958556194458,
+            "ORA_Pur": 0.7140740740740741,
+            "ORA_Hyb": 0.5666666666666667
+          },
+          "PRMA_Ours": {
+            "E2E_NMI": 0.7269766337422574,
+            "E2E_ARI": 0.5417411758403791,
+            "E2E_Pur": 0.6703703703703704,
+            "E2E_Hyb": 0.554320987654321,
+            "ORA_NMI": 0.7845913125068043,
+            "ORA_ARI": 0.6297474261906384,
+            "ORA_Pur": 0.7240740740740741,
+            "ORA_Hyb": 0.6419753086419753
+          }
+        },
+        "humaid_en_open": {
+          "Raw_Encoder": {
+            "E2E_NMI": 0.6539088249339383,
+            "E2E_ARI": 0.32370248633102605,
+            "E2E_Pur": 0.4724358974358974,
+            "E2E_Hyb": 0.23504273504273504,
+            "ORA_NMI": 0.741375926919489,
+            "ORA_ARI": 0.425886900180934,
+            "ORA_Pur": 0.5477564102564103,
+            "ORA_Hyb": 0.405982905982906
+          },
+          "ZCA_Whitening": {
+            "E2E_NMI": 0.661063239996531,
+            "E2E_ARI": 0.3447325010626761,
+            "E2E_Pur": 0.4842948717948718,
+            "E2E_Hyb": 0.29914529914529914,
+            "ORA_NMI": 0.7447490782034709,
+            "ORA_ARI": 0.4020558774436881,
+            "ORA_Pur": 0.5275641025641026,
+            "ORA_Hyb": 0.39636752136752135
+          },
+          "LEACE": {
+            "E2E_NMI": 0.6586572388132553,
+            "E2E_ARI": 0.3413242781143418,
+            "E2E_Pur": 0.48653846153846153,
+            "E2E_Hyb": 0.31837606837606836,
+            "ORA_NMI": 0.7417806390764802,
+            "ORA_ARI": 0.4133111163652432,
+            "ORA_Pur": 0.5378205128205128,
+            "ORA_Hyb": 0.34935897435897434
+          },
+          "LDA_Global": {
+            "E2E_NMI": 0.6537789558296419,
+            "E2E_ARI": 0.33825974767452816,
+            "E2E_Pur": 0.49903846153846154,
+            "E2E_Hyb": 0.2361111111111111,
+            "ORA_NMI": 0.7362071576818309,
+            "ORA_ARI": 0.4292689167869751,
+            "ORA_Pur": 0.5596153846153846,
+            "ORA_Hyb": 0.39316239316239315
+          },
+          "LDA_WithinParent": {
+            "E2E_NMI": 0.6510017375967795,
+            "E2E_ARI": 0.32020499086001686,
+            "E2E_Pur": 0.48205128205128206,
+            "E2E_Hyb": 0.20726495726495728,
+            "ORA_NMI": 0.7369537747436902,
+            "ORA_ARI": 0.4268794545132082,
+            "ORA_Pur": 0.5576923076923077,
+            "ORA_Hyb": 0.38995726495726496
+          },
+          "Ridge_Global": {
+            "E2E_NMI": 0.6511536810768243,
+            "E2E_ARI": 0.3344883890351906,
+            "E2E_Pur": 0.47724358974358977,
+            "E2E_Hyb": 0.20726495726495728,
+            "ORA_NMI": 0.7443664809940203,
+            "ORA_ARI": 0.4417434305260029,
+            "ORA_Pur": 0.5592948717948718,
+            "ORA_Hyb": 0.4519230769230769
+          },
+          "IA_Global": {
+            "E2E_NMI": 0.6492384483149245,
+            "E2E_ARI": 0.323331324872708,
+            "E2E_Pur": 0.48333333333333334,
+            "E2E_Hyb": 0.24465811965811965,
+            "ORA_NMI": 0.742072935848728,
+            "ORA_ARI": 0.4437789748587326,
+            "ORA_Pur": 0.5580128205128205,
+            "ORA_Hyb": 0.4358974358974359
+          },
+          "Ridge_WithinParent": {
+            "E2E_NMI": 0.6536015926447054,
+            "E2E_ARI": 0.3333065683329649,
+            "E2E_Pur": 0.4881410256410256,
+            "E2E_Hyb": 0.2361111111111111,
+            "ORA_NMI": 0.7513612541221477,
+            "ORA_ARI": 0.4864669007929987,
+            "ORA_Pur": 0.5865384615384616,
+            "ORA_Hyb": 0.5438034188034188
+          },
+          "PRMA_Ours": {
+            "E2E_NMI": 0.6522198841261966,
+            "E2E_ARI": 0.33114878927795477,
+            "E2E_Pur": 0.48333333333333334,
+            "E2E_Hyb": 0.2264957264957265,
+            "ORA_NMI": 0.7503555582237509,
+            "ORA_ARI": 0.48376267793922695,
+            "ORA_Pur": 0.583974358974359,
+            "ORA_Hyb": 0.5459401709401709
+          }
+        }
+      },
+      "significance": {
+        "crisislext26_en_open": {
+          "Raw_Encoder": {
+            "ORA": {
+              "mcnemar_b_ours_only": 256,
+              "mcnemar_c_base_only": 34,
+              "mcnemar_p": 2.757418265073269e-43,
+              "hyb_diff": 0.2372,
+              "hyb_boot_ci95": [
+                0.2062,
+                0.2703
+              ],
+              "hyb_boot_p": 0.0,
+              "on_ari_diff": 0.1389,
+              "on_ari_boot_ci95": [
+                0.1076,
+                0.1747
+              ],
+              "on_ari_boot_p": 0.0
+            },
+            "E2E": {
+              "mcnemar_b_ours_only": 157,
+              "mcnemar_c_base_only": 59,
+              "mcnemar_p": 1.85253310253301e-11,
+              "hyb_diff": 0.1047,
+              "hyb_boot_ci95": [
+                0.0737,
+                0.1335
+              ],
+              "hyb_boot_p": 0.0,
+              "on_ari_diff": 0.0712,
+              "on_ari_boot_ci95": [
+                0.0448,
+                0.1007
+              ],
+              "on_ari_boot_p": 0.0
+            }
+          },
+          "ZCA_Whitening": {
+            "ORA": {
+              "mcnemar_b_ours_only": 242,
+              "mcnemar_c_base_only": 69,
+              "mcnemar_p": 1.1078954328320294e-23,
+              "hyb_diff": 0.1848,
+              "hyb_boot_ci95": [
+                0.1506,
+                0.2201
+              ],
+              "hyb_boot_p": 0.0,
+              "on_ari_diff": 0.119,
+              "on_ari_boot_ci95": [
+                0.089,
+                0.1534
+              ],
+              "on_ari_boot_p": 0.0
+            },
+            "E2E": {
+              "mcnemar_b_ours_only": 157,
+              "mcnemar_c_base_only": 63,
+              "mcnemar_p": 1.921037399010299e-10,
+              "hyb_diff": 0.1004,
+              "hyb_boot_ci95": [
+                0.0694,
+                0.1293
+              ],
+              "hyb_boot_p": 0.0,
+              "on_ari_diff": 0.0667,
+              "on_ari_boot_ci95": [
+                0.0397,
+                0.0977
+              ],
+              "on_ari_boot_p": 0.0
+            }
+          },
+          "LEACE": {
+            "ORA": {
+              "mcnemar_b_ours_only": 257,
+              "mcnemar_c_base_only": 63,
+              "mcnemar_p": 5.98568628361041e-29,
+              "hyb_diff": 0.2073,
+              "hyb_boot_ci95": [
+                0.172,
+                0.2415
+              ],
+              "hyb_boot_p": 0.0,
+              "on_ari_diff": 0.106,
+              "on_ari_boot_ci95": [
+                0.0779,
+                0.1398
+              ],
+              "on_ari_boot_p": 0.0
+            },
+            "E2E": {
+              "mcnemar_b_ours_only": 183,
+              "mcnemar_c_base_only": 62,
+              "mcnemar_p": 4.798659875252926e-15,
+              "hyb_diff": 0.1293,
+              "hyb_boot_ci95": [
+                0.0962,
+                0.1613
+              ],
+              "hyb_boot_p": 0.0,
+              "on_ari_diff": 0.0789,
+              "on_ari_boot_ci95": [
+                0.0504,
+                0.1106
+              ],
+              "on_ari_boot_p": 0.0
+            }
+          },
+          "LDA_Global": {
+            "ORA": {
+              "mcnemar_b_ours_only": 205,
+              "mcnemar_c_base_only": 69,
+              "mcnemar_p": 7.786631496165773e-17,
+              "hyb_diff": 0.1453,
+              "hyb_boot_ci95": [
+                0.1132,
+                0.1784
+              ],
+              "hyb_boot_p": 0.0,
+              "on_ari_diff": 0.1147,
+              "on_ari_boot_ci95": [
+                0.086,
+                0.1453
+              ],
+              "on_ari_boot_p": 0.0
+            },
+            "E2E": {
+              "mcnemar_b_ours_only": 150,
+              "mcnemar_c_base_only": 31,
+              "mcnemar_p": 6.339331068662102e-20,
+              "hyb_diff": 0.1271,
+              "hyb_boot_ci95": [
+                0.1004,
+                0.1549
+              ],
+              "hyb_boot_p": 0.0,
+              "on_ari_diff": 0.0907,
+              "on_ari_boot_ci95": [
+                0.0641,
+                0.1201
+              ],
+              "on_ari_boot_p": 0.0
+            }
+          },
+          "LDA_WithinParent": {
+            "ORA": {
+              "mcnemar_b_ours_only": 210,
+              "mcnemar_c_base_only": 66,
+              "mcnemar_p": 1.1555467698717737e-18,
+              "hyb_diff": 0.1538,
+              "hyb_boot_ci95": [
+                0.1207,
+                0.1859
+              ],
+              "hyb_boot_p": 0.0,
+              "on_ari_diff": 0.1135,
+              "on_ari_boot_ci95": [
+                0.0833,
+                0.1448
+              ],
+              "on_ari_boot_p": 0.0
+            },
+            "E2E": {
+              "mcnemar_b_ours_only": 165,
+              "mcnemar_c_base_only": 49,
+              "mcnemar_p": 7.017472469866279e-16,
+              "hyb_diff": 0.1239,
+              "hyb_boot_ci95": [
+                0.094,
+                0.1517
+              ],
+              "hyb_boot_p": 0.0,
+              "on_ari_diff": 0.0851,
+              "on_ari_boot_ci95": [
+                0.0589,
+                0.1141
+              ],
+              "on_ari_boot_p": 0.0
+            }
+          },
+          "Ridge_Global": {
+            "ORA": {
+              "mcnemar_b_ours_only": 180,
+              "mcnemar_c_base_only": 44,
+              "mcnemar_p": 1.0243341442258296e-20,
+              "hyb_diff": 0.1453,
+              "hyb_boot_ci95": [
+                0.1165,
+                0.1763
+              ],
+              "hyb_boot_p": 0.0,
+              "on_ari_diff": 0.1053,
+              "on_ari_boot_ci95": [
+                0.0742,
+                0.1388
+              ],
+              "on_ari_boot_p": 0.0
+            },
+            "E2E": {
+              "mcnemar_b_ours_only": 129,
+              "mcnemar_c_base_only": 35,
+              "mcnemar_p": 7.449758856863471e-14,
+              "hyb_diff": 0.1004,
+              "hyb_boot_ci95": [
+                0.0737,
+                0.1261
+              ],
+              "hyb_boot_p": 0.0,
+              "on_ari_diff": 0.0441,
+              "on_ari_boot_ci95": [
+                0.0171,
+                0.074
+              ],
+              "on_ari_boot_p": 0.005
+            }
+          },
+          "IA_Global": {
+            "ORA": {
+              "mcnemar_b_ours_only": 131,
+              "mcnemar_c_base_only": 32,
+              "mcnemar_p": 2.0226109201259765e-15,
+              "hyb_diff": 0.1058,
+              "hyb_boot_ci95": [
+                0.0801,
+                0.1325
+              ],
+              "hyb_boot_p": 0.0,
+              "on_ari_diff": 0.0884,
+              "on_ari_boot_ci95": [
+                0.0618,
+                0.1165
+              ],
+              "on_ari_boot_p": 0.0
+            },
+            "E2E": {
+              "mcnemar_b_ours_only": 115,
+              "mcnemar_c_base_only": 36,
+              "mcnemar_p": 7.999412780845501e-11,
+              "hyb_diff": 0.0844,
+              "hyb_boot_ci95": [
+                0.0598,
+                0.11
+              ],
+              "hyb_boot_p": 0.0,
+              "on_ari_diff": 0.0431,
+              "on_ari_boot_ci95": [
+                0.0184,
+                0.0729
+              ],
+              "on_ari_boot_p": 0.003
+            }
+          },
+          "Ridge_WithinParent": {
+            "ORA": {
+              "mcnemar_b_ours_only": 38,
+              "mcnemar_c_base_only": 49,
+              "mcnemar_p": 0.2836071084054854,
+              "hyb_diff": -0.0118,
+              "hyb_boot_ci95": [
+                -0.031,
+                0.0075
+              ],
+              "hyb_boot_p": 0.253,
+              "on_ari_diff": -0.0158,
+              "on_ari_boot_ci95": [
+                -0.0379,
+                0.0045
+              ],
+              "on_ari_boot_p": 0.144
+            },
+            "E2E": {
+              "mcnemar_b_ours_only": 40,
+              "mcnemar_c_base_only": 15,
+              "mcnemar_p": 0.0010158471941252854,
+              "hyb_diff": 0.0267,
+              "hyb_boot_ci95": [
+                0.0107,
+                0.0417
+              ],
+              "hyb_boot_p": 0.002,
+              "on_ari_diff": 0.01,
+              "on_ari_boot_ci95": [
+                -0.0087,
+                0.0267
+              ],
+              "on_ari_boot_p": 0.318
+            }
+          }
+        },
+        "crisisnlp_en_open": {
+          "Raw_Encoder": {
+            "ORA": {
+              "mcnemar_b_ours_only": 157,
+              "mcnemar_c_base_only": 34,
+              "mcnemar_p": 4.323999772823732e-20,
+              "hyb_diff": 0.1519,
+              "hyb_boot_ci95": [
+                0.1198,
+                0.1852
+              ],
+              "hyb_boot_p": 0.0,
+              "on_ari_diff": 0.196,
+              "on_ari_boot_ci95": [
+                0.1551,
+                0.2364
+              ],
+              "on_ari_boot_p": 0.0
+            },
+            "E2E": {
+              "mcnemar_b_ours_only": 133,
+              "mcnemar_c_base_only": 20,
+              "mcnemar_p": 1.1396946559943534e-21,
+              "hyb_diff": 0.1395,
+              "hyb_boot_ci95": [
+                0.1123,
+                0.1679
+              ],
+              "hyb_boot_p": 0.0,
+              "on_ari_diff": 0.156,
+              "on_ari_boot_ci95": [
+                0.1257,
+                0.1871
+              ],
+              "on_ari_boot_p": 0.0
+            }
+          },
+          "ZCA_Whitening": {
+            "ORA": {
+              "mcnemar_b_ours_only": 195,
+              "mcnemar_c_base_only": 39,
+              "mcnemar_p": 3.8709416062169916e-26,
+              "hyb_diff": 0.1926,
+              "hyb_boot_ci95": [
+                0.158,
+                0.2284
+              ],
+              "hyb_boot_p": 0.0,
+              "on_ari_diff": 0.2495,
+              "on_ari_boot_ci95": [
+                0.2081,
+                0.2902
+              ],
+              "on_ari_boot_p": 0.0
+            },
+            "E2E": {
+              "mcnemar_b_ours_only": 132,
+              "mcnemar_c_base_only": 21,
+              "mcnemar_p": 7.290949803013338e-21,
+              "hyb_diff": 0.137,
+              "hyb_boot_ci95": [
+                0.1099,
+                0.1654
+              ],
+              "hyb_boot_p": 0.0,
+              "on_ari_diff": 0.1559,
+              "on_ari_boot_ci95": [
+                0.1286,
+                0.1862
+              ],
+              "on_ari_boot_p": 0.0
+            }
+          },
+          "LEACE": {
+            "ORA": {
+              "mcnemar_b_ours_only": 199,
+              "mcnemar_c_base_only": 45,
+              "mcnemar_p": 2.7162366408315314e-24,
+              "hyb_diff": 0.1901,
+              "hyb_boot_ci95": [
+                0.1556,
+                0.226
+              ],
+              "hyb_boot_p": 0.0,
+              "on_ari_diff": 0.1962,
+              "on_ari_boot_ci95": [
+                0.1558,
+                0.2382
+              ],
+              "on_ari_boot_p": 0.0
+            },
+            "E2E": {
+              "mcnemar_b_ours_only": 149,
+              "mcnemar_c_base_only": 19,
+              "mcnemar_p": 3.33298643379015e-26,
+              "hyb_diff": 0.1605,
+              "hyb_boot_ci95": [
+                0.1309,
+                0.1914
+              ],
+              "hyb_boot_p": 0.0,
+              "on_ari_diff": 0.1357,
+              "on_ari_boot_ci95": [
+                0.108,
+                0.165
+              ],
+              "on_ari_boot_p": 0.0
+            }
+          },
+          "LDA_Global": {
+            "ORA": {
+              "mcnemar_b_ours_only": 190,
+              "mcnemar_c_base_only": 39,
+              "mcnemar_p": 4.966749305631231e-25,
+              "hyb_diff": 0.1864,
+              "hyb_boot_ci95": [
+                0.1531,
+                0.2235
+              ],
+              "hyb_boot_p": 0.0,
+              "on_ari_diff": 0.194,
+              "on_ari_boot_ci95": [
+                0.1482,
+                0.2375
+              ],
+              "on_ari_boot_p": 0.0
+            },
+            "E2E": {
+              "mcnemar_b_ours_only": 132,
+              "mcnemar_c_base_only": 30,
+              "mcnemar_p": 1.8253286401945031e-16,
+              "hyb_diff": 0.1259,
+              "hyb_boot_ci95": [
+                0.0963,
+                0.1568
+              ],
+              "hyb_boot_p": 0.0,
+              "on_ari_diff": 0.1524,
+              "on_ari_boot_ci95": [
+                0.1192,
+                0.187
+              ],
+              "on_ari_boot_p": 0.0
+            }
+          },
+          "LDA_WithinParent": {
+            "ORA": {
+              "mcnemar_b_ours_only": 182,
+              "mcnemar_c_base_only": 37,
+              "mcnemar_p": 3.384288758322562e-24,
+              "hyb_diff": 0.179,
+              "hyb_boot_ci95": [
+                0.1457,
+                0.2123
+              ],
+              "hyb_boot_p": 0.0,
+              "on_ari_diff": 0.1554,
+              "on_ari_boot_ci95": [
+                0.108,
+                0.1978
+              ],
+              "on_ari_boot_p": 0.0
+            },
+            "E2E": {
+              "mcnemar_b_ours_only": 128,
+              "mcnemar_c_base_only": 40,
+              "mcnemar_p": 6.181833481984441e-12,
+              "hyb_diff": 0.1086,
+              "hyb_boot_ci95": [
+                0.0778,
+                0.1383
+              ],
+              "hyb_boot_p": 0.0,
+              "on_ari_diff": 0.0954,
+              "on_ari_boot_ci95": [
+                0.0596,
+                0.1277
+              ],
+              "on_ari_boot_p": 0.0
+            }
+          },
+          "Ridge_Global": {
+            "ORA": {
+              "mcnemar_b_ours_only": 157,
+              "mcnemar_c_base_only": 32,
+              "mcnemar_p": 5.263950007429619e-21,
+              "hyb_diff": 0.1543,
+              "hyb_boot_ci95": [
+                0.1235,
+                0.1864
+              ],
+              "hyb_boot_p": 0.0,
+              "on_ari_diff": 0.1302,
+              "on_ari_boot_ci95": [
+                0.0892,
+                0.1718
+              ],
+              "on_ari_boot_p": 0.0
+            },
+            "E2E": {
+              "mcnemar_b_ours_only": 108,
+              "mcnemar_c_base_only": 31,
+              "mcnemar_p": 3.518691048707083e-11,
+              "hyb_diff": 0.0951,
+              "hyb_boot_ci95": [
+                0.0679,
+                0.1223
+              ],
+              "hyb_boot_p": 0.0,
+              "on_ari_diff": 0.1013,
+              "on_ari_boot_ci95": [
+                0.0686,
+                0.1368
+              ],
+              "on_ari_boot_p": 0.0
+            }
+          },
+          "IA_Global": {
+            "ORA": {
+              "mcnemar_b_ours_only": 142,
+              "mcnemar_c_base_only": 41,
+              "mcnemar_p": 3.057056605939159e-14,
+              "hyb_diff": 0.1247,
+              "hyb_boot_ci95": [
+                0.0938,
+                0.1568
+              ],
+              "hyb_boot_p": 0.0,
+              "on_ari_diff": 0.167,
+              "on_ari_boot_ci95": [
+                0.1274,
+                0.2073
+              ],
+              "on_ari_boot_p": 0.0
+            },
+            "E2E": {
+              "mcnemar_b_ours_only": 90,
+              "mcnemar_c_base_only": 13,
+              "mcnemar_p": 2.4570971290651306e-15,
+              "hyb_diff": 0.0951,
+              "hyb_boot_ci95": [
+                0.0716,
+                0.1185
+              ],
+              "hyb_boot_p": 0.0,
+              "on_ari_diff": 0.0766,
+              "on_ari_boot_ci95": [
+                0.0495,
+                0.1046
+              ],
+              "on_ari_boot_p": 0.0
+            }
+          },
+          "Ridge_WithinParent": {
+            "ORA": {
+              "mcnemar_b_ours_only": 86,
+              "mcnemar_c_base_only": 25,
+              "mcnemar_p": 5.03214154913279e-09,
+              "hyb_diff": 0.0753,
+              "hyb_boot_ci95": [
+                0.0506,
+                0.0988
+              ],
+              "hyb_boot_p": 0.0,
+              "on_ari_diff": 0.0725,
+              "on_ari_boot_ci95": [
+                0.035,
+                0.1065
+              ],
+              "on_ari_boot_p": 0.001
+            },
+            "E2E": {
+              "mcnemar_b_ours_only": 22,
+              "mcnemar_c_base_only": 36,
+              "mcnemar_p": 0.08694889972991102,
+              "hyb_diff": -0.0173,
+              "hyb_boot_ci95": [
+                -0.0358,
+                0.0012
+              ],
+              "hyb_boot_p": 0.066,
+              "on_ari_diff": 0.0062,
+              "on_ari_boot_ci95": [
+                -0.0183,
+                0.0299
+              ],
+              "on_ari_boot_p": 0.642
+            }
+          }
+        },
+        "humaid_en_open": {
+          "Raw_Encoder": {
+            "ORA": {
+              "mcnemar_b_ours_only": 157,
+              "mcnemar_c_base_only": 26,
+              "mcnemar_p": 4.9907158598538524e-24,
+              "hyb_diff": 0.14,
+              "hyb_boot_ci95": [
+                0.1132,
+                0.1677
+              ],
+              "hyb_boot_p": 0.0,
+              "on_ari_diff": 0.1665,
+              "on_ari_boot_ci95": [
+                0.1336,
+                0.1996
+              ],
+              "on_ari_boot_p": 0.0
+            },
+            "E2E": {
+              "mcnemar_b_ours_only": 68,
+              "mcnemar_c_base_only": 76,
+              "mcnemar_p": 0.5598211377107976,
+              "hyb_diff": -0.0085,
+              "hyb_boot_ci95": [
+                -0.0353,
+                0.016
+              ],
+              "hyb_boot_p": 0.534,
+              "on_ari_diff": 0.0754,
+              "on_ari_boot_ci95": [
+                0.0451,
+                0.1093
+              ],
+              "on_ari_boot_p": 0.0
+            }
+          },
+          "ZCA_Whitening": {
+            "ORA": {
+              "mcnemar_b_ours_only": 196,
+              "mcnemar_c_base_only": 56,
+              "mcnemar_p": 2.1783059550067797e-19,
+              "hyb_diff": 0.1496,
+              "hyb_boot_ci95": [
+                0.1186,
+                0.1816
+              ],
+              "hyb_boot_p": 0.0,
+              "on_ari_diff": 0.2053,
+              "on_ari_boot_ci95": [
+                0.1705,
+                0.2436
+              ],
+              "on_ari_boot_p": 0.0
+            },
+            "E2E": {
+              "mcnemar_b_ours_only": 81,
+              "mcnemar_c_base_only": 149,
+              "mcnemar_p": 8.649652801163948e-06,
+              "hyb_diff": -0.0726,
+              "hyb_boot_ci95": [
+                -0.1047,
+                -0.0417
+              ],
+              "hyb_boot_p": 0.0,
+              "on_ari_diff": 0.0356,
+              "on_ari_boot_ci95": [
+                0.0025,
+                0.0754
+              ],
+              "on_ari_boot_p": 0.035
+            }
+          },
+          "LEACE": {
+            "ORA": {
+              "mcnemar_b_ours_only": 208,
+              "mcnemar_c_base_only": 24,
+              "mcnemar_p": 9.092274804087172e-38,
+              "hyb_diff": 0.1966,
+              "hyb_boot_ci95": [
+                0.1677,
+                0.2265
+              ],
+              "hyb_boot_p": 0.0,
+              "on_ari_diff": 0.1933,
+              "on_ari_boot_ci95": [
+                0.1602,
+                0.2272
+              ],
+              "on_ari_boot_p": 0.0
+            },
+            "E2E": {
+              "mcnemar_b_ours_only": 77,
+              "mcnemar_c_base_only": 163,
+              "mcnemar_p": 2.9419127278219672e-08,
+              "hyb_diff": -0.0919,
+              "hyb_boot_ci95": [
+                -0.125,
+                -0.0609
+              ],
+              "hyb_boot_p": 0.0,
+              "on_ari_diff": 0.0353,
+              "on_ari_boot_ci95": [
+                0.0013,
+                0.0761
+              ],
+              "on_ari_boot_p": 0.04
+            }
+          },
+          "LDA_Global": {
+            "ORA": {
+              "mcnemar_b_ours_only": 191,
+              "mcnemar_c_base_only": 48,
+              "mcnemar_p": 2.2228404824811993e-21,
+              "hyb_diff": 0.1528,
+              "hyb_boot_ci95": [
+                0.1207,
+                0.1848
+              ],
+              "hyb_boot_p": 0.0,
+              "on_ari_diff": 0.1605,
+              "on_ari_boot_ci95": [
+                0.1201,
+                0.1978
+              ],
+              "on_ari_boot_p": 0.0
+            },
+            "E2E": {
+              "mcnemar_b_ours_only": 122,
+              "mcnemar_c_base_only": 131,
+              "mcnemar_p": 0.6150831119049539,
+              "hyb_diff": -0.0096,
+              "hyb_boot_ci95": [
+                -0.0438,
+                0.0224
+              ],
+              "hyb_boot_p": 0.562,
+              "on_ari_diff": 0.048,
+              "on_ari_boot_ci95": [
+                0.0064,
+                0.0907
+              ],
+              "on_ari_boot_p": 0.025
+            }
+          },
+          "LDA_WithinParent": {
+            "ORA": {
+              "mcnemar_b_ours_only": 185,
+              "mcnemar_c_base_only": 39,
+              "mcnemar_p": 6.2345664269057656e-24,
+              "hyb_diff": 0.156,
+              "hyb_boot_ci95": [
+                0.1271,
+                0.1849
+              ],
+              "hyb_boot_p": 0.0,
+              "on_ari_diff": 0.1674,
+              "on_ari_boot_ci95": [
+                0.1298,
+                0.2016
+              ],
+              "on_ari_boot_p": 0.0
+            },
+            "E2E": {
+              "mcnemar_b_ours_only": 92,
+              "mcnemar_c_base_only": 74,
+              "mcnemar_p": 0.18685382164683675,
+              "hyb_diff": 0.0192,
+              "hyb_boot_ci95": [
+                -0.0075,
+                0.0449
+              ],
+              "hyb_boot_p": 0.182,
+              "on_ari_diff": 0.0837,
+              "on_ari_boot_ci95": [
+                0.0458,
+                0.117
+              ],
+              "on_ari_boot_p": 0.0
+            }
+          },
+          "Ridge_Global": {
+            "ORA": {
+              "mcnemar_b_ours_only": 106,
+              "mcnemar_c_base_only": 18,
+              "mcnemar_p": 2.3143806930564677e-16,
+              "hyb_diff": 0.094,
+              "hyb_boot_ci95": [
+                0.0726,
+                0.1165
+              ],
+              "hyb_boot_p": 0.0,
+              "on_ari_diff": 0.124,
+              "on_ari_boot_ci95": [
+                0.0923,
+                0.1554
+              ],
+              "on_ari_boot_p": 0.0
+            },
+            "E2E": {
+              "mcnemar_b_ours_only": 26,
+              "mcnemar_c_base_only": 8,
+              "mcnemar_p": 0.0029350556433200836,
+              "hyb_diff": 0.0192,
+              "hyb_boot_ci95": [
+                0.0075,
+                0.031
+              ],
+              "hyb_boot_p": 0.001,
+              "on_ari_diff": -0.0125,
+              "on_ari_boot_ci95": [
+                -0.0306,
+                0.0052
+              ],
+              "on_ari_boot_p": 0.175
+            }
+          },
+          "IA_Global": {
+            "ORA": {
+              "mcnemar_b_ours_only": 122,
+              "mcnemar_c_base_only": 19,
+              "mcnemar_p": 1.3381936476810786e-19,
+              "hyb_diff": 0.11,
+              "hyb_boot_ci95": [
+                0.0865,
+                0.1325
+              ],
+              "hyb_boot_p": 0.0,
+              "on_ari_diff": 0.119,
+              "on_ari_boot_ci95": [
+                0.0893,
+                0.1481
+              ],
+              "on_ari_boot_p": 0.0
+            },
+            "E2E": {
+              "mcnemar_b_ours_only": 34,
+              "mcnemar_c_base_only": 51,
+              "mcnemar_p": 0.08205429958748713,
+              "hyb_diff": -0.0182,
+              "hyb_boot_ci95": [
+                -0.0385,
+                0.0011
+              ],
+              "hyb_boot_p": 0.067,
+              "on_ari_diff": 0.0474,
+              "on_ari_boot_ci95": [
+                0.0209,
+                0.0719
+              ],
+              "on_ari_boot_p": 0.001
+            }
+          },
+          "Ridge_WithinParent": {
+            "ORA": {
+              "mcnemar_b_ours_only": 17,
+              "mcnemar_c_base_only": 15,
+              "mcnemar_p": 0.860050065908581,
+              "hyb_diff": 0.0021,
+              "hyb_boot_ci95": [
+                -0.0096,
+                0.0139
+              ],
+              "hyb_boot_p": 0.792,
+              "on_ari_diff": -0.0101,
+              "on_ari_boot_ci95": [
+                -0.028,
+                0.007
+              ],
+              "on_ari_boot_p": 0.248
+            },
+            "E2E": {
+              "mcnemar_b_ours_only": 10,
+              "mcnemar_c_base_only": 19,
+              "mcnemar_p": 0.13604594767093658,
+              "hyb_diff": -0.0096,
+              "hyb_boot_ci95": [
+                -0.0214,
+                0.0011
+              ],
+              "hyb_boot_p": 0.114,
+              "on_ari_diff": -0.0152,
+              "on_ari_boot_ci95": [
+                -0.0322,
+                0.0018
+              ],
+              "on_ari_boot_p": 0.08
+            }
+          }
+        },
+        "pooled_3bench": {
+          "Raw_Encoder": {
+            "ORA": {
+              "mcnemar_b_ours_only": 570,
+              "mcnemar_c_base_only": 94,
+              "mcnemar_p": 5.483285802317988e-84,
+              "hyb_diff": 0.1775,
+              "hyb_boot_ci95": [
+                0.1607,
+                0.1957
+              ],
+              "hyb_boot_p": 0.0,
+              "on_ari_diff": 0.1504,
+              "on_ari_boot_ci95": [
+                0.1322,
+                0.1711
+              ],
+              "on_ari_boot_p": 0.0
+            },
+            "E2E": {
+              "mcnemar_b_ours_only": 358,
+              "mcnemar_c_base_only": 155,
+              "mcnemar_p": 1.5781007413277524e-19,
+              "hyb_diff": 0.0757,
+              "hyb_boot_ci95": [
+                0.0597,
+                0.0925
+              ],
+              "hyb_boot_p": 0.0,
+              "on_ari_diff": 0.0833,
+              "on_ari_boot_ci95": [
+                0.068,
+                0.1025
+              ],
+              "on_ari_boot_p": 0.0
+            }
+          },
+          "ZCA_Whitening": {
+            "ORA": {
+              "mcnemar_b_ours_only": 633,
+              "mcnemar_c_base_only": 164,
+              "mcnemar_p": 9.825141072759798e-66,
+              "hyb_diff": 0.1749,
+              "hyb_boot_ci95": [
+                0.1559,
+                0.1946
+              ],
+              "hyb_boot_p": 0.0,
+              "on_ari_diff": 0.1684,
+              "on_ari_boot_ci95": [
+                0.1501,
+                0.1909
+              ],
+              "on_ari_boot_p": 0.0
+            },
+            "E2E": {
+              "mcnemar_b_ours_only": 370,
+              "mcnemar_c_base_only": 233,
+              "mcnemar_p": 2.67484064996639e-08,
+              "hyb_diff": 0.0511,
+              "hyb_boot_ci95": [
+                0.0339,
+                0.0708
+              ],
+              "hyb_boot_p": 0.0,
+              "on_ari_diff": 0.0729,
+              "on_ari_boot_ci95": [
+                0.0571,
+                0.0942
+              ],
+              "on_ari_boot_p": 0.0
+            }
+          },
+          "LEACE": {
+            "ORA": {
+              "mcnemar_b_ours_only": 664,
+              "mcnemar_c_base_only": 132,
+              "mcnemar_p": 4.4479373311246635e-86,
+              "hyb_diff": 0.1984,
+              "hyb_boot_ci95": [
+                0.1797,
+                0.217
+              ],
+              "hyb_boot_p": 0.0,
+              "on_ari_diff": 0.1438,
+              "on_ari_boot_ci95": [
+                0.1256,
+                0.1646
+              ],
+              "on_ari_boot_p": 0.0
+            },
+            "E2E": {
+              "mcnemar_b_ours_only": 409,
+              "mcnemar_c_base_only": 244,
+              "mcnemar_p": 1.1074498043938787e-10,
+              "hyb_diff": 0.0615,
+              "hyb_boot_ci95": [
+                0.0432,
+                0.0805
+              ],
+              "hyb_boot_p": 0.0,
+              "on_ari_diff": 0.0723,
+              "on_ari_boot_ci95": [
+                0.0562,
+                0.0926
+              ],
+              "on_ari_boot_p": 0.0
+            }
+          },
+          "LDA_Global": {
+            "ORA": {
+              "mcnemar_b_ours_only": 586,
+              "mcnemar_c_base_only": 156,
+              "mcnemar_p": 2.2391898564883234e-59,
+              "hyb_diff": 0.1603,
+              "hyb_boot_ci95": [
+                0.1413,
+                0.179
+              ],
+              "hyb_boot_p": 0.0,
+              "on_ari_diff": 0.1409,
+              "on_ari_boot_ci95": [
+                0.1206,
+                0.1597
+              ],
+              "on_ari_boot_p": 0.0
+            },
+            "E2E": {
+              "mcnemar_b_ours_only": 404,
+              "mcnemar_c_base_only": 192,
+              "mcnemar_p": 2.409624848061601e-18,
+              "hyb_diff": 0.079,
+              "hyb_boot_ci95": [
+                0.0611,
+                0.0977
+              ],
+              "hyb_boot_p": 0.0,
+              "on_ari_diff": 0.0886,
+              "on_ari_boot_ci95": [
+                0.0711,
+                0.1073
+              ],
+              "on_ari_boot_p": 0.0
+            }
+          },
+          "LDA_WithinParent": {
+            "ORA": {
+              "mcnemar_b_ours_only": 577,
+              "mcnemar_c_base_only": 142,
+              "mcnemar_p": 5.241588762238862e-63,
+              "hyb_diff": 0.1622,
+              "hyb_boot_ci95": [
+                0.1439,
+                0.1805
+              ],
+              "hyb_boot_p": 0.0,
+              "on_ari_diff": 0.1353,
+              "on_ari_boot_ci95": [
+                0.115,
+                0.1542
+              ],
+              "on_ari_boot_p": 0.0
+            },
+            "E2E": {
+              "mcnemar_b_ours_only": 385,
+              "mcnemar_c_base_only": 163,
+              "mcnemar_p": 1.016064495778675e-21,
+              "hyb_diff": 0.0828,
+              "hyb_boot_ci95": [
+                0.066,
+                0.0999
+              ],
+              "hyb_boot_p": 0.0,
+              "on_ari_diff": 0.0796,
+              "on_ari_boot_ci95": [
+                0.0614,
+                0.097
+              ],
+              "on_ari_boot_p": 0.0
+            }
+          },
+          "Ridge_Global": {
+            "ORA": {
+              "mcnemar_b_ours_only": 443,
+              "mcnemar_c_base_only": 94,
+              "mcnemar_p": 3.731582467336813e-55,
+              "hyb_diff": 0.1301,
+              "hyb_boot_ci95": [
+                0.1145,
+                0.1462
+              ],
+              "hyb_boot_p": 0.0,
+              "on_ari_diff": 0.1067,
+              "on_ari_boot_ci95": [
+                0.0891,
+                0.127
+              ],
+              "on_ari_boot_p": 0.0
+            },
+            "E2E": {
+              "mcnemar_b_ours_only": 263,
+              "mcnemar_c_base_only": 74,
+              "mcnemar_p": 5.689062742959185e-26,
+              "hyb_diff": 0.0705,
+              "hyb_boot_ci95": [
+                0.0578,
+                0.0839
+              ],
+              "hyb_boot_p": 0.0,
+              "on_ari_diff": 0.0403,
+              "on_ari_boot_ci95": [
+                0.0248,
+                0.0588
+              ],
+              "on_ari_boot_p": 0.0
+            }
+          },
+          "IA_Global": {
+            "ORA": {
+              "mcnemar_b_ours_only": 395,
+              "mcnemar_c_base_only": 92,
+              "mcnemar_p": 9.551277533329721e-46,
+              "hyb_diff": 0.113,
+              "hyb_boot_ci95": [
+                0.0973,
+                0.1294
+              ],
+              "hyb_boot_p": 0.0,
+              "on_ari_diff": 0.1101,
+              "on_ari_boot_ci95": [
+                0.093,
+                0.1281
+              ],
+              "on_ari_boot_p": 0.0
+            },
+            "E2E": {
+              "mcnemar_b_ours_only": 239,
+              "mcnemar_c_base_only": 100,
+              "mcnemar_p": 2.8836994616023846e-14,
+              "hyb_diff": 0.0518,
+              "hyb_boot_ci95": [
+                0.0391,
+                0.0656
+              ],
+              "hyb_boot_p": 0.0,
+              "on_ari_diff": 0.0436,
+              "on_ari_boot_ci95": [
+                0.0285,
+                0.06
+              ],
+              "on_ari_boot_p": 0.0
+            }
+          },
+          "Ridge_WithinParent": {
+            "ORA": {
+              "mcnemar_b_ours_only": 141,
+              "mcnemar_c_base_only": 89,
+              "mcnemar_p": 0.0007364754357923624,
+              "hyb_diff": 0.0194,
+              "hyb_boot_ci95": [
+                0.0086,
+                0.0302
+              ],
+              "hyb_boot_p": 0.0,
+              "on_ari_diff": 0.0107,
+              "on_ari_boot_ci95": [
+                -0.0026,
+                0.0242
+              ],
+              "on_ari_boot_p": 0.111
+            },
+            "E2E": {
+              "mcnemar_b_ours_only": 72,
+              "mcnemar_c_base_only": 70,
+              "mcnemar_p": 0.9331607923848083,
+              "hyb_diff": 0.0007,
+              "hyb_boot_ci95": [
+                -0.0078,
+                0.0093
+              ],
+              "hyb_boot_p": 0.911,
+              "on_ari_diff": 0.0042,
+              "on_ari_boot_ci95": [
+                -0.0067,
+                0.0143
+              ],
+              "on_ari_boot_p": 0.477
+            }
+          }
+        }
+      },
+      "macro_avg": {
+        "Raw_Encoder": {
+          "E2E_NMI": 0.7001131402511706,
+          "E2E_ARI": 0.41177164326091115,
+          "E2E_Pur": 0.5615408357075024,
+          "E2E_Hyb": 0.3152659069325736,
+          "ORA_NMI": 0.7546289975622306,
+          "ORA_ARI": 0.472073021963792,
+          "ORA_Pur": 0.6099548907882242,
+          "ORA_Hyb": 0.40340297562519783
+        },
+        "ZCA_Whitening": {
+          "E2E_NMI": 0.7014917508873815,
+          "E2E_ARI": 0.4178959930902654,
+          "E2E_Pur": 0.5614529914529914,
+          "E2E_Hyb": 0.3388809749920861,
+          "ORA_NMI": 0.754307379656229,
+          "ORA_ARI": 0.4572891164662016,
+          "ORA_Pur": 0.5965147198480532,
+          "ORA_Hyb": 0.4040677429566318
+        },
+        "LEACE": {
+          "E2E_NMI": 0.7015719252928337,
+          "E2E_ARI": 0.4188811782743389,
+          "E2E_Pur": 0.5671272554605888,
+          "E2E_Hyb": 0.32785691674580564,
+          "ORA_NMI": 0.7542283523975303,
+          "ORA_ARI": 0.4691350083741675,
+          "ORA_Pur": 0.60593779677113,
+          "ORA_Hyb": 0.3817426400759734
+        },
+        "LDA_Global": {
+          "E2E_NMI": 0.6980364825192673,
+          "E2E_ARI": 0.41564814631850494,
+          "E2E_Pur": 0.5751709401709402,
+          "E2E_Hyb": 0.3126701487812599,
+          "ORA_NMI": 0.7519403536646659,
+          "ORA_ARI": 0.47799989254645353,
+          "ORA_Pur": 0.6221699905033239,
+          "ORA_Hyb": 0.4182336182336182
+        },
+        "LDA_WithinParent": {
+          "E2E_NMI": 0.6975337829659654,
+          "E2E_ARI": 0.41655495131647724,
+          "E2E_Pur": 0.5728988603988604,
+          "E2E_Hyb": 0.30988445710667933,
+          "ORA_NMI": 0.7528858318631189,
+          "ORA_ARI": 0.4818068020191634,
+          "ORA_Pur": 0.6255270655270656,
+          "ORA_Hyb": 0.41678537511870845
+        },
+        "Ridge_Global": {
+          "E2E_NMI": 0.7004832647807718,
+          "E2E_ARI": 0.4244137571394721,
+          "E2E_Pur": 0.5760849952516619,
+          "E2E_Hyb": 0.3222459639126306,
+          "ORA_NMI": 0.757571156928062,
+          "ORA_ARI": 0.487354819622692,
+          "ORA_Pur": 0.6237773029439696,
+          "ORA_Hyb": 0.44852010129787906
+        },
+        "IA_Global": {
+          "E2E_NMI": 0.70057366473776,
+          "E2E_ARI": 0.423538129193048,
+          "E2E_Pur": 0.5733736942070276,
+          "E2E_Hyb": 0.34005223171889837,
+          "ORA_NMI": 0.7567384190737405,
+          "ORA_ARI": 0.4872641560109195,
+          "ORA_Pur": 0.621213200379867,
+          "ORA_Hyb": 0.4662314023425134
+        },
+        "Ridge_WithinParent": {
+          "E2E_NMI": 0.7049376233520076,
+          "E2E_ARI": 0.4358000473998834,
+          "E2E_Pur": 0.5984852801519468,
+          "E2E_Hyb": 0.39388255777144665,
+          "ORA_NMI": 0.7638912408846679,
+          "ORA_ARI": 0.5222525890025809,
+          "ORA_Pur": 0.6552255460588795,
+          "ORA_Hyb": 0.5578347578347578
+        },
+        "PRMA_Ours": {
+          "E2E_NMI": 0.7041948915440305,
+          "E2E_ARI": 0.4355710275295288,
+          "E2E_Pur": 0.5920465337132005,
+          "E2E_Hyb": 0.39381924659702444,
+          "ORA_NMI": 0.7638959120238015,
+          "ORA_ARI": 0.5267212981192906,
+          "ORA_Pur": 0.6556742640075974,
+          "ORA_Hyb": 0.5797325102880658
+        }
+      }
+    }
+  }
+}
